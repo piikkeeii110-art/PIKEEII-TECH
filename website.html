@@ -5,14 +5,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="PIKEEII-TECH — Technology, Business, Innovation and Digital Solutions.">
     <title>PIKEEII-TECH | Home</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
     <!-- WELCOME SECTION -->
-    <header>
+    <header class="home-hero" id="home">
 
         <h1><em>hii im piikkeeii</em></h1>
 
@@ -28,27 +30,26 @@
             projects designed to turn ideas into reality.
         </h3>
 
-        <button>
-            <strong>Discover More</strong>
-        </button>
+        <div class="hero-actions">
+            <a href="#about" class="primary-btn">
+                <strong>Discover More ↗</strong>
+            </a>
 
-        <button>
-            <strong>Explore Projects</strong>
-        </button>
+            <a href="projects.html" class="secondary-btn">
+                <strong>Explore Projects ↗</strong>
+            </a>
+        </div>
 
     </header>
 
 
-    <!-- ABOUT ME SECTION -->
     <main>
 
+        <!-- ABOUT ME -->
         <section id="about">
 
             <fieldset>
-
-                <legend>
-                    <h3>About Me</h3>
-                </legend>
+                <legend><h3>About Me</h3></legend>
 
                 <p>
                     <em>PIKEEII`s-TECH</em> is a technology-focused
@@ -66,14 +67,15 @@
                     skills and innovation to create solutions that
                     make everyday activities easier and more efficient.
                 </p>
-
             </fieldset>
 
         </section>
 
 
-        <!-- WHAT WE DO SECTION -->
+        <!-- WHAT WE DO -->
         <section id="what-we-do">
+
+            <h2>What We Do</h2>
 
             <ol>
                 <li>Software Development</li>
@@ -86,14 +88,11 @@
         </section>
 
 
-        <!-- AREAS OF INTEREST SECTION -->
+        <!-- AREAS OF INTEREST -->
         <section id="interests">
 
             <details>
-
-                <summary>
-                    <strong>Areas of Interests</strong>
-                </summary>
+                <summary><strong>Areas of Interests</strong></summary>
 
                 <ul>
                     <li>Frontend and backend development.</li>
@@ -106,91 +105,95 @@
                     <li>Cybersecurity and system architecture.</li>
                     <li>Cloud computing and digital transformation.</li>
                 </ul>
-
             </details>
 
         </section>
 
 
-        <!-- FEATURED PROJECTS SECTION -->
+        <!-- FEATURED PROJECTS -->
         <section id="featured-projects">
 
             <fieldset>
-
-                <legend>
-                    <h3>Featured Projects</h3>
-                </legend>
+                <legend><h3>Featured Projects</h3></legend>
 
                 <div class="project-card">
-
                     <p>
                         <strong>BMS v2.0:</strong>
                         A comprehensive Business Management System
                         covering sales, inventory, finance, CRM and
                         business operations.
                     </p>
-
                 </div>
 
-
                 <div class="project-card">
-
                     <p>
                         <strong>Student Technology Solutions:</strong>
                         Digital systems designed to improve student
                         experiences, campus operations and learning.
                     </p>
-
                 </div>
 
-
                 <div class="project-card">
-
                     <p>
                         <strong>NEXUS AI:</strong>
                         An experimental personal AI assistant
                         combining software, hardware and intelligent
                         interactions.
                     </p>
-
                 </div>
+
+                <a href="projects.html" class="primary-btn">
+                    View All Projects ↗
+                </a>
 
             </fieldset>
 
         </section>
 
 
-        <!-- LATEST UPDATES SECTION -->
+        <!-- LATEST UPDATES -->
         <section id="latest-updates">
 
             <details>
-
-                <summary>
-                    <strong>latest updates</strong>
-                </summary>
+                <summary><strong>Latest Updates</strong></summary>
 
                 <ol>
                     <li>Project BMS v2.0 updated with new features.</li>
                     <li>Student Technology Solutions launched.</li>
                     <li>NEXUS AI prototype completed.</li>
                 </ol>
-
             </details>
+
+        </section>
+
+
+        <!-- QUICK NAVIGATION -->
+        <section id="quick-navigation">
+
+            <h2>Explore PIKEEII-TECH</h2>
+
+            <div class="quick-navigation-grid">
+
+                <a href="projects.html">Projects ↗</a>
+                <a href="tools.html">Developer Tools ↗</a>
+                <a href="ai-lab.html">AI Lab ↗</a>
+                <a href="student-hub.html">Student Hub ↗</a>
+                <a href="blog.html">Technology Blog ↗</a>
+                <a href="contact.html">Contact ↗</a>
+
+            </div>
 
         </section>
 
     </main>
 
 
-    <!-- FOOTER SECTION -->
+    <!-- FOOTER -->
     <footer class="site-footer">
 
         <div class="footer-container">
 
-
-            <!-- BRAND -->
             <div class="footer-brand">
-
                 <h2>PIKEEII-TECH<span>.</span></h2>
 
                 <p class="tagline">
@@ -203,60 +206,44 @@
                     software and transforming ideas into
                     practical digital solutions.
                 </p>
-
             </div>
 
 
-            <!-- EXPLORE -->
             <div class="footer-column">
-
                 <h3>Explore</h3>
-
-                <a href="website.html">Home</a>
+                <a href="index.html">Home</a>
                 <a href="projects.html">Projects</a>
                 <a href="tools.html">Tools</a>
                 <a href="ai-lab.html">AI Lab</a>
-
             </div>
 
 
-            <!-- RESOURCES -->
             <div class="footer-column">
-
                 <h3>Resources</h3>
-
                 <a href="student-hub.html">Student Hub</a>
                 <a href="blog.html">Blog</a>
-                <a href="#">Tutorials</a>
-                <a href="#">Documentation</a>
-
+                <a href="student-hub.html#resources">Tutorials</a>
+                <a href="student-hub.html#resources">Documentation</a>
             </div>
 
 
-            <!-- CONNECT -->
             <div class="footer-column">
-
                 <h3>Connect</h3>
-
                 <a href="contact.html">Contact Us</a>
-                <a href="#">Collaborations</a>
-                <a href="#">Project Inquiries</a>
-
+                <a href="contact.html#contact-form">Collaborations</a>
+                <a href="contact.html#contact-form">Project Inquiries</a>
             </div>
 
         </div>
 
 
-        <!-- FOOTER BOTTOM -->
         <div class="footer-bottom">
 
             <div class="social-links">
-
-                <a href="#">GitHub</a>
-                <a href="#">LinkedIn</a>
-                <a href="#">Instagram</a>
-                <a href="#">YouTube</a>
-
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
             </div>
 
             <p>

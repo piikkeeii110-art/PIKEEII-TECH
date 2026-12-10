@@ -1,10 +1,13 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore programming tutorials, web development lessons, database resources, revision notes and student projects at PIKEEII-TECH Student Hub.">
+
+    <meta name="description" content="Learn programming, web development, databases, networking and computer applications at PIKEEII-TECH Student Hub.">
+
     <title>Student Hub | PIKEEII-TECH</title>
 
     <link rel="stylesheet" href="css/style.css">
@@ -15,851 +18,1182 @@
 
 <body>
 
-<!-- NAVIGATION -->
-<nav class="hub-nav">
-    <a href="index.html" class="hub-brand">
-        <span class="hub-brand-icon">&lt;/&gt;</span>
-        PIKEEII<span>-TECH</span>
-    </a>
+    <!-- NAVIGATION -->
+    <nav class="hub-nav">
 
-    <button class="hub-menu-toggle" id="hubMenuToggle"
-            aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-    </button>
-
-    <div class="hub-nav-links" id="hubNavLinks">
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="tools.html">Tools</a>
-        <a href="ai-lab.html">AI Lab</a>
-        <a href="student-hub.html" class="active">Student Hub</a>
-        <a href="blog.html">Blog</a>
-        <a href="contact.html">Contact</a>
-    </div>
-</nav>
-
-
-<main>
-
-    <!-- HERO -->
-    <section class="hub-hero">
-
-        <div class="hub-grid-bg"></div>
-        <div class="hub-orb hub-orb-one"></div>
-        <div class="hub-orb hub-orb-two"></div>
-
-        <div class="hub-hero-content reveal">
-
-            <span class="hub-eyebrow">
-                <span class="hub-live-dot"></span>
-                STUDENT HUB / LEARN • PRACTICE • BUILD
-            </span>
-
-            <h1>
-                Learn Skills.
-                <span>Build Knowledge.</span>
-                Create Solutions.
-            </h1>
-
-            <p>
-                Your digital learning space for programming, web development,
-                databases, computer applications, networking and technology
-                projects. Learn concepts, practise your skills and turn
-                knowledge into practical solutions.
-            </p>
-
-            <div class="hub-hero-actions">
-                <a href="#learning-paths" class="hub-btn hub-btn-primary">
-                    Explore Learning
-                    <span>↗</span>
-                </a>
-
-                <a href="#practice" class="hub-btn hub-btn-outline">
-                    Practise Coding
-                </a>
-            </div>
-
-            <div class="hub-hero-stats">
-                <div>
-                    <strong>06+</strong>
-                    <small>Learning Areas</small>
-                </div>
-                <div>
-                    <strong>∞</strong>
-                    <small>Practice Possibilities</small>
-                </div>
-                <div>
-                    <strong>01</strong>
-                    <small>Learning Community</small>
-                </div>
-            </div>
-
-        </div>
-
-
-        <!-- DECORATIVE LEARNING DASHBOARD -->
-        <div class="hub-hero-visual reveal">
-
-            <div class="learning-window">
-
-                <div class="learning-window-top">
-                    <div class="window-dots">
-                        <span></span><span></span><span></span>
-                    </div>
-                    <small>STUDENT DASHBOARD</small>
-                    <span class="dashboard-indicator">ACTIVE</span>
-                </div>
-
-                <div class="learning-window-body">
-
-                    <div class="learning-welcome">
-                        <span>YOUR LEARNING SPACE</span>
-                        <h3>Welcome, Developer.</h3>
-                        <p>What would you like to learn today?</p>
-                    </div>
-
-                    <div class="learning-progress">
-                        <div class="progress-info">
-                            <span>Web Development</span>
-                            <strong>Learning path</strong>
-                        </div>
-                        <div class="progress-track">
-                            <span></span>
-                        </div>
-                    </div>
-
-                    <div class="dashboard-course-grid">
-                        <div class="dashboard-course">
-                            <span class="mini-code">&lt;/&gt;</span>
-                            <small>HTML & CSS</small>
-                        </div>
-                        <div class="dashboard-course">
-                            <span class="mini-js">JS</span>
-                            <small>JavaScript</small>
-                        </div>
-                        <div class="dashboard-course">
-                            <span class="mini-db">DB</span>
-                            <small>Database</small>
-                        </div>
-                        <div class="dashboard-course">
-                            <span class="mini-net">NET</span>
-                            <small>Networking</small>
-                        </div>
-                    </div>
-
-                    <div class="dashboard-bottom">
-                        <span>LEARN</span>
-                        <span>→</span>
-                        <span>PRACTISE</span>
-                        <span>→</span>
-                        <span>BUILD</span>
-                    </div>
-
-                </div>
-            </div>
-
-            <div class="floating-learning-card floating-card-one">
-                <span class="floating-card-icon">01</span>
-                <div>
-                    <strong>Understand</strong>
-                    <small>Learn the concepts</small>
-                </div>
-            </div>
-
-            <div class="floating-learning-card floating-card-two">
-                <span class="floating-card-icon">02</span>
-                <div>
-                    <strong>Apply</strong>
-                    <small>Practise your skills</small>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- INTRODUCTION -->
-    <section class="hub-intro section-space reveal">
-
-        <div class="hub-section-heading">
-            <span class="hub-label">ABOUT STUDENT HUB</span>
-            <h2>Knowledge becomes powerful when you <span>apply it.</span></h2>
-        </div>
-
-        <p>
-            Student Hub is a technology learning space designed to support
-            students and aspiring developers. It brings together technical
-            tutorials, practical exercises, academic revision materials
-            and project-based learning.
-
-            Whether you are starting with HTML or exploring databases,
-            networking and software development, the goal is to help you
-            understand concepts and develop practical skills.
-        </p>
-
-    </section>
-
-
-    <!-- LEARNING PATHS -->
-    <section class="hub-learning section-space" id="learning-paths">
-
-        <div class="hub-section-heading centered reveal">
-            <span class="hub-label">EXPLORE YOUR LEARNING PATH</span>
-            <h2>What would you like to <span>learn?</span></h2>
-            <p>Choose an area and start developing your technical knowledge.</p>
-        </div>
-
-
-        <div class="learning-path-grid">
-
-            <!-- PROGRAMMING -->
-            <article class="learning-path-card reveal">
-                <div class="path-icon purple-icon">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/>
-                    </svg>
-                </div>
-
-                <span class="path-number">01 / PROGRAMMING</span>
-                <h3>Programming Tutorials</h3>
-
-                <p>
-                    Learn programming logic, syntax, variables, conditions,
-                    loops, functions and object-oriented programming.
-                </p>
-
-                <div class="path-topics">
-                    <span>C Programming</span>
-                    <span>JavaScript</span>
-                    <span>PHP</span>
-                    <span>Python</span>
-                </div>
-
-                <a href="#tutorials">Explore tutorials <span>↗</span></a>
-            </article>
-
-
-            <!-- WEB DEVELOPMENT -->
-            <article class="learning-path-card reveal">
-                <div class="path-icon blue-icon">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <rect x="3" y="3" width="18" height="18" rx="3"/>
-                        <path d="M3 9h18M8 3v6m-1 5-2 2 2 2m4-4h4"/>
-                    </svg>
-                </div>
-
-                <span class="path-number">02 / WEB DEVELOPMENT</span>
-                <h3>Web Development Lessons</h3>
-
-                <p>
-                    Understand how websites work, from frontend interfaces
-                    to backend development, APIs and deployment.
-                </p>
-
-                <div class="path-topics">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>Node.js</span>
-                </div>
-
-                <a href="#tutorials">Explore tutorials <span>↗</span></a>
-            </article>
-
-
-            <!-- DATABASE -->
-            <article class="learning-path-card reveal">
-                <div class="path-icon cyan-icon">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <ellipse cx="12" cy="5" rx="9" ry="3"/>
-                        <path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/>
-                        <path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/>
-                    </svg>
-                </div>
-
-                <span class="path-number">03 / DATABASES</span>
-                <h3>Database Management</h3>
-
-                <p>
-                    Learn database design, SQL queries, relationships,
-                    normalization and database administration.
-                </p>
-
-                <div class="path-topics">
-                    <span>SQL</span>
-                    <span>MySQL</span>
-                    <span>PostgreSQL</span>
-                    <span>ERD</span>
-                </div>
-
-                <a href="#tutorials">Explore tutorials <span>↗</span></a>
-            </article>
-
-
-            <!-- COMPUTER APPLICATIONS -->
-            <article class="learning-path-card reveal">
-                <div class="path-icon orange-icon">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <rect x="3" y="3" width="18" height="14" rx="2"/>
-                        <path d="M8 21h8m-4-4v4M7 8h4m-4 3h10"/>
-                    </svg>
-                </div>
-
-                <span class="path-number">04 / COMPUTER APPLICATIONS</span>
-                <h3>Computer Applications</h3>
-
-                <p>
-                    Explore operating systems, office applications,
-                    file management, productivity tools and digital skills.
-                </p>
-
-                <div class="path-topics">
-                    <span>MS Word</span>
-                    <span>Excel</span>
-                    <span>PowerPoint</span>
-                    <span>Windows</span>
-                </div>
-
-                <a href="#tutorials">Explore tutorials <span>↗</span></a>
-            </article>
-
-
-            <!-- NETWORKING -->
-            <article class="learning-path-card reveal">
-                <div class="path-icon green-icon">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <rect x="9" y="2" width="6" height="6" rx="1"/>
-                        <rect x="2" y="16" width="6" height="6" rx="1"/>
-                        <rect x="16" y="16" width="6" height="6" rx="1"/>
-                        <path d="M12 8v4M5 16v-4h14v4"/>
-                    </svg>
-                </div>
-
-                <span class="path-number">05 / NETWORKING</span>
-                <h3>Networking Fundamentals</h3>
-
-                <p>
-                    Understand how computers communicate, how the internet
-                    works and how networks are designed and secured.
-                </p>
-
-                <div class="path-topics">
-                    <span>IP Addressing</span>
-                    <span>LAN / WAN</span>
-                    <span>DNS</span>
-                    <span>Protocols</span>
-                </div>
-
-                <a href="#tutorials">Explore tutorials <span>↗</span></a>
-            </article>
-
-
-            <!-- STUDENT PROJECTS -->
-            <article class="learning-path-card reveal">
-                <div class="path-icon pink-icon">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="m12 3 9 5-9 5-9-5 9-5Z"/>
-                        <path d="m3 12 9 5 9-5M3 16l9 5 9-5"/>
-                    </svg>
-                </div>
-
-                <span class="path-number">06 / PROJECT DEVELOPMENT</span>
-                <h3>Student Projects</h3>
-
-                <p>
-                    Learn through practical projects, system development,
-                    documentation, teamwork and problem-solving.
-                </p>
-
-                <div class="path-topics">
-                    <span>Websites</span>
-                    <span>Systems</span>
-                    <span>Databases</span>
-                    <span>Applications</span>
-                </div>
-
-                <a href="#student-projects">Explore projects <span>↗</span></a>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- TUTORIALS -->
-    <section class="hub-tutorials section-space" id="tutorials">
-
-        <div class="hub-section-heading reveal">
-            <span class="hub-label">LEARN STEP BY STEP</span>
-            <h2>Featured <span>Tutorials</span></h2>
-            <p>Start with the fundamentals and progress towards practical development.</p>
-        </div>
-
-        <div class="tutorial-filter reveal">
-            <button class="tutorial-filter-btn active" data-filter="all">All Tutorials</button>
-            <button class="tutorial-filter-btn" data-filter="programming">Programming</button>
-            <button class="tutorial-filter-btn" data-filter="web">Web Development</button>
-            <button class="tutorial-filter-btn" data-filter="database">Database</button>
-            <button class="tutorial-filter-btn" data-filter="networking">Networking</button>
-        </div>
-
-        <div class="tutorial-grid">
-
-            <article class="tutorial-card reveal" data-category="web">
-                <div class="tutorial-cover cover-html">
-                    <span>HTML</span>
-                    <small>01 / WEB DEVELOPMENT</small>
-                </div>
-                <div class="tutorial-info">
-                    <span class="tutorial-level">BEGINNER</span>
-                    <h3>Introduction to HTML</h3>
-                    <p>Understand HTML elements, document structure, headings, links, lists and forms.</p>
-                    <div class="tutorial-footer">
-                        <span>Web Development</span>
-                        <a href="#learning-paths">Explore ↗</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="tutorial-card reveal" data-category="web">
-                <div class="tutorial-cover cover-css">
-                    <span>CSS</span>
-                    <small>02 / WEB DEVELOPMENT</small>
-                </div>
-                <div class="tutorial-info">
-                    <span class="tutorial-level intermediate">INTERMEDIATE</span>
-                    <h3>CSS & Responsive Design</h3>
-                    <p>Learn selectors, layouts, Flexbox, Grid, animations and responsive interfaces.</p>
-                    <div class="tutorial-footer">
-                        <span>Web Development</span>
-                        <a href="#learning-paths">Explore ↗</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="tutorial-card reveal" data-category="programming">
-                <div class="tutorial-cover cover-js">
-                    <span>JS</span>
-                    <small>03 / PROGRAMMING</small>
-                </div>
-                <div class="tutorial-info">
-                    <span class="tutorial-level beginner">BEGINNER</span>
-                    <h3>JavaScript Fundamentals</h3>
-                    <p>Explore variables, data types, operators, functions, arrays and DOM interaction.</p>
-                    <div class="tutorial-footer">
-                        <span>Programming</span>
-                        <a href="#learning-paths">Explore ↗</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="tutorial-card reveal" data-category="database">
-                <div class="tutorial-cover cover-sql">
-                    <span>SQL</span>
-                    <small>04 / DATABASE MANAGEMENT</small>
-                </div>
-                <div class="tutorial-info">
-                    <span class="tutorial-level beginner">BEGINNER</span>
-                    <h3>Introduction to SQL</h3>
-                    <p>Learn CREATE, INSERT, SELECT, UPDATE, DELETE, filtering and sorting records.</p>
-                    <div class="tutorial-footer">
-                        <span>Database</span>
-                        <a href="#learning-paths">Explore ↗</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="tutorial-card reveal" data-category="programming">
-                <div class="tutorial-cover cover-php">
-                    <span>PHP</span>
-                    <small>05 / BACKEND DEVELOPMENT</small>
-                </div>
-                <div class="tutorial-info">
-                    <span class="tutorial-level intermediate">INTERMEDIATE</span>
-                    <h3>PHP Backend Basics</h3>
-                    <p>Understand server-side scripting, forms, sessions and database connections.</p>
-                    <div class="tutorial-footer">
-                        <span>Programming</span>
-                        <a href="#learning-paths">Explore ↗</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="tutorial-card reveal" data-category="networking">
-                <div class="tutorial-cover cover-network">
-                    <span>NET</span>
-                    <small>06 / NETWORKING</small>
-                </div>
-                <div class="tutorial-info">
-                    <span class="tutorial-level beginner">BEGINNER</span>
-                    <h3>Networking Fundamentals</h3>
-                    <p>Explore IP addresses, routers, switches, network types and internet protocols.</p>
-                    <div class="tutorial-footer">
-                        <span>Networking</span>
-                        <a href="#learning-paths">Explore ↗</a>
-                    </div>
-                </div>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- CODING PRACTICE -->
-    <section class="hub-practice section-space" id="practice">
-
-        <div class="hub-section-heading centered reveal">
-            <span class="hub-label">LEARN BY DOING</span>
-            <h2>Programming <span>Practice Lab</span></h2>
-            <p>Test your knowledge with a small interactive programming exercise.</p>
-        </div>
-
-        <div class="practice-layout reveal">
-
-            <div class="practice-sidebar">
-                <span class="practice-sidebar-label">EXERCISES</span>
-
-                <button class="exercise-option active"
-                        data-exercise="html">
-                    <span class="exercise-icon">01</span>
-                    HTML Basics
-                </button>
-
-                <button class="exercise-option"
-                        data-exercise="css">
-                    <span class="exercise-icon">02</span>
-                    CSS Basics
-                </button>
-
-                <button class="exercise-option"
-                        data-exercise="javascript">
-                    <span class="exercise-icon">03</span>
-                    JavaScript Basics
-                </button>
-
-                <button class="exercise-option"
-                        data-exercise="sql">
-                    <span class="exercise-icon">04</span>
-                    SQL Basics
-                </button>
-            </div>
-
-
-            <div class="practice-main">
-
-                <div class="practice-header">
-                    <div>
-                        <span class="hub-label">INTERACTIVE EXERCISE</span>
-                        <h3 id="exerciseTitle">HTML Basics</h3>
-                    </div>
-                    <span class="exercise-level">BEGINNER</span>
-                </div>
-
-                <p class="exercise-question" id="exerciseQuestion">
-                    Which HTML element is used to create the largest heading?
-                </p>
-
-                <div class="exercise-options" id="exerciseOptions">
-
-                    <label class="answer-option">
-                        <input type="radio" name="exerciseAnswer" value="a">
-                        <span>A.</span>
-                        <code>&lt;head&gt;</code>
-                    </label>
-
-                    <label class="answer-option">
-                        <input type="radio" name="exerciseAnswer" value="b">
-                        <span>B.</span>
-                        <code>&lt;h1&gt;</code>
-                    </label>
-
-                    <label class="answer-option">
-                        <input type="radio" name="exerciseAnswer" value="c">
-                        <span>C.</span>
-                        <code>&lt;title&gt;</code>
-                    </label>
-
-                    <label class="answer-option">
-                        <input type="radio" name="exerciseAnswer" value="d">
-                        <span>D.</span>
-                        <code>&lt;p&gt;</code>
-                    </label>
-
-                </div>
-
-                <div class="exercise-feedback" id="exerciseFeedback"
-                     aria-live="polite">
-                    Select an answer and check your knowledge.
-                </div>
-
-                <div class="practice-actions">
-                    <button class="hub-btn hub-btn-primary"
-                            id="checkAnswer">
-                        Check Answer
-                    </button>
-
-                    <button class="hub-btn hub-btn-outline"
-                            id="nextQuestion">
-                        Next Exercise →
-                    </button>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- REVISION NOTES -->
-    <section class="hub-revision section-space" id="revision">
-
-        <div class="hub-section-heading reveal">
-            <span class="hub-label">ACADEMIC SUPPORT</span>
-            <h2>Revision & <span>Study Resources</span></h2>
-            <p>Organize your learning and prepare for assessments with structured materials.</p>
-        </div>
-
-        <div class="revision-grid">
-
-            <article class="revision-card reveal">
-                <div class="revision-icon">01</div>
-                <div>
-                    <h3>Short Revision Notes</h3>
-                    <p>Concise explanations of key topics and definitions.</p>
-                    <a href="#learning-paths">Explore notes ↗</a>
-                </div>
-            </article>
-
-            <article class="revision-card reveal">
-                <div class="revision-icon">02</div>
-                <div>
-                    <h3>Worked Examples</h3>
-                    <p>Step-by-step solutions to technical and academic problems.</p>
-                    <a href="#practice">Practise now ↗</a>
-                </div>
-            </article>
-
-            <article class="revision-card reveal">
-                <div class="revision-icon">03</div>
-                <div>
-                    <h3>Practice Questions</h3>
-                    <p>Test your understanding with exercises and quizzes.</p>
-                    <a href="#practice">Try exercises ↗</a>
-                </div>
-            </article>
-
-            <article class="revision-card reveal">
-                <div class="revision-icon">04</div>
-                <div>
-                    <h3>Learning Resources</h3>
-                    <p>Useful documentation, tutorials and external references.</p>
-                    <a href="#resources">View resources ↗</a>
-                </div>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- STUDENT PROJECTS -->
-    <section class="hub-projects section-space" id="student-projects">
-
-        <div class="hub-section-heading centered reveal">
-            <span class="hub-label">FROM LEARNING TO CREATION</span>
-            <h2>Student <span>Project Showcase</span></h2>
-            <p>Practical work that demonstrates creativity, problem-solving and technical skills.</p>
-        </div>
-
-        <div class="student-project-grid">
-
-            <article class="student-project-card reveal">
-                <div class="student-project-visual project-web">
-                    <span class="project-visual-code">&lt;HTML /&gt;</span>
-                    <div class="project-browser">
-                        <div></div><div></div><div></div>
-                    </div>
-                </div>
-                <div class="student-project-info">
-                    <span>WEB DEVELOPMENT</span>
-                    <h3>Personal Portfolio Website</h3>
-                    <p>A responsive website presenting skills, projects and technical interests.</p>
-                    <div class="experiment-tags">
-                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="student-project-card reveal">
-                <div class="student-project-visual project-database">
-                    <span class="project-visual-code">DATABASE</span>
-                    <div class="database-cylinder">
-                        <span></span><span></span><span></span>
-                    </div>
-                </div>
-                <div class="student-project-info">
-                    <span>DATABASE SYSTEMS</span>
-                    <h3>Student Records System</h3>
-                    <p>A database application for organizing student information and academic records.</p>
-                    <div class="experiment-tags">
-                        <span>SQL</span><span>PHP</span><span>MySQL</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="student-project-card reveal">
-                <div class="student-project-visual project-management">
-                    <span class="project-visual-code">SYSTEM DESIGN</span>
-                    <div class="system-blocks">
-                        <span></span><span></span><span></span>
-                    </div>
-                </div>
-                <div class="student-project-info">
-                    <span>BUSINESS SYSTEMS</span>
-                    <h3>Business Management System</h3>
-                    <p>A project exploring business operations, inventory, sales and reporting.</p>
-                    <div class="experiment-tags">
-                        <span>Node.js</span><span>SQL</span><span>API</span>
-                    </div>
-                </div>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- EXTERNAL LEARNING RESOURCES -->
-    <section class="hub-resources section-space" id="resources">
-
-        <div class="hub-section-heading reveal">
-            <span class="hub-label">CONTINUE LEARNING</span>
-            <h2>Useful Learning <span>Platforms</span></h2>
-            <p>Explore external platforms for documentation, courses and practical learning.</p>
-        </div>
-
-        <div class="hub-resource-grid">
-
-            <a href="https://developer.mozilla.org/"
-               target="_blank" rel="noopener"
-               class="hub-resource-card reveal">
-                <span class="resource-symbol">MDN</span>
-                <div>
-                    <h3>MDN Web Docs</h3>
-                    <p>HTML, CSS, JavaScript and web development documentation.</p>
-                </div>
-                <span class="resource-arrow">↗</span>
-            </a>
-
-            <a href="https://www.w3schools.com/"
-               target="_blank" rel="noopener"
-               class="hub-resource-card reveal">
-                <span class="resource-symbol">W3</span>
-                <div>
-                    <h3>W3Schools</h3>
-                    <p>Beginner-friendly programming and web development tutorials.</p>
-                </div>
-                <span class="resource-arrow">↗</span>
-            </a>
-
-            <a href="https://www.freecodecamp.org/"
-               target="_blank" rel="noopener"
-               class="hub-resource-card reveal">
-                <span class="resource-symbol">FCC</span>
-                <div>
-                    <h3>freeCodeCamp</h3>
-                    <p>Interactive programming lessons and practical projects.</p>
-                </div>
-                <span class="resource-arrow">↗</span>
-            </a>
-
-            <a href="https://www.sqlbolt.com/"
-               target="_blank" rel="noopener"
-               class="hub-resource-card reveal">
-                <span class="resource-symbol">SQL</span>
-                <div>
-                    <h3>SQLBolt</h3>
-                    <p>Interactive SQL lessons and database exercises.</p>
-                </div>
-                <span class="resource-arrow">↗</span>
-            </a>
-
-            <a href="https://www.cisco.com/site/us/en/learn/training-certifications/training/index.html"
-               target="_blank" rel="noopener"
-               class="hub-resource-card reveal">
-                <span class="resource-symbol">CC</span>
-                <div>
-                    <h3>Cisco Learning</h3>
-                    <p>Networking and IT learning resources.</p>
-                </div>
-                <span class="resource-arrow">↗</span>
-            </a>
-
-            <a href="https://www.khanacademy.org/computing"
-               target="_blank" rel="noopener"
-               class="hub-resource-card reveal">
-                <span class="resource-symbol">KA</span>
-                <div>
-                    <h3>Khan Academy</h3>
-                    <p>Computer science and programming learning resources.</p>
-                </div>
-                <span class="resource-arrow">↗</span>
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- FINAL CTA -->
-    <section class="hub-cta">
-
-        <div class="hub-cta-glow"></div>
-
-        <div class="reveal">
-            <span class="hub-label">YOUR NEXT STEP STARTS HERE</span>
-
-            <h2>
-                Don't just learn technology.
-                <span>Build with it.</span>
-            </h2>
-
-            <p>
-                Learn something new, practise what you know
-                and turn your ideas into working projects.
-            </p>
-
-            <a href="projects.html" class="hub-btn hub-btn-primary">
-                Explore Technology Projects ↗
-            </a>
-        </div>
-
-    </section>
-
-</main>
-
-
-<!-- FOOTER -->
-<footer class="hub-footer">
-
-    <div class="hub-footer-main">
         <a href="index.html" class="hub-brand">
             <span class="hub-brand-icon">&lt;/&gt;</span>
             PIKEEII<span>-TECH</span>
         </a>
 
-        <p>Technology, Business, Innovation and Digital Solutions.</p>
-    </div>
+        <button class="hub-menu-toggle" id="hubMenuToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
 
-    <div class="hub-footer-bottom">
-        <p>© 2026 PIKEEII-TECH. All rights reserved.</p>
-        <p>Designed with purpose. Built through hands.</p>
-    </div>
+        <div class="hub-nav-links" id="hubNavLinks">
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="tools.html">Tools</a>
+            <a href="ai-lab.html">AI Lab</a>
+            <a href="student-hub.html" class="active">Student Hub</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
 
-</footer>
+    </nav>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hub-hero">
+
+            <div class="hub-grid-bg"></div>
+            <div class="hub-orb hub-orb-one"></div>
+            <div class="hub-orb hub-orb-two"></div>
+
+            <div class="hub-hero-content reveal">
+
+                <span class="hub-eyebrow">
+                    <span class="hub-live-dot"></span>
+                    STUDENT HUB / LEARN • PRACTICE • BUILD
+                </span>
+
+                <h1>
+                    Learn Skills.
+                    <span>Build Knowledge.</span>
+                    Create Solutions.
+                </h1>
+
+                <p>
+                    Your digital learning space for programming,
+                    web development, databases, computer applications,
+                    networking and technology projects.
+
+                    Learn concepts, practise your skills and turn
+                    knowledge into practical solutions.
+                </p>
+
+                <div class="hub-hero-actions">
+
+                    <a href="#learning-paths"
+                        class="hub-btn hub-btn-primary">
+                        Explore Learning <span>↗</span>
+                    </a>
+
+                    <a href="#practice"
+                        class="hub-btn hub-btn-outline">
+                        Practise Coding
+                    </a>
+
+                </div>
+
+                <div class="hub-hero-stats">
+
+                    <div>
+                        <strong>06+</strong>
+                        <small>Learning Areas</small>
+                    </div>
+
+                    <div>
+                        <strong>∞</strong>
+                        <small>Practice Possibilities</small>
+                    </div>
+
+                    <div>
+                        <strong>01</strong>
+                        <small>Learning Community</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO DASHBOARD -->
+            <div class="hub-hero-visual reveal">
+
+                <div class="learning-window">
+
+                    <div class="learning-window-top">
+                        <div class="window-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+
+                        <small>STUDENT DASHBOARD</small>
+                        <span class="dashboard-indicator">ACTIVE</span>
+                    </div>
+
+                    <div class="learning-window-body">
+
+                        <div class="learning-welcome">
+                            <span>YOUR LEARNING SPACE</span>
+                            <h3>Welcome, Developer.</h3>
+                            <p>What would you like to learn today?</p>
+                        </div>
+
+                        <div class="learning-progress">
+
+                            <div class="progress-info">
+                                <span>Web Development</span>
+                                <strong>Learning path</strong>
+                            </div>
+
+                            <div class="progress-track">
+                                <span></span>
+                            </div>
+
+                        </div>
+
+                        <div class="dashboard-course-grid">
+
+                            <div class="dashboard-course">
+                                <span class="mini-code">&lt;/&gt;</span>
+                                <small>HTML & CSS</small>
+                            </div>
+
+                            <div class="dashboard-course">
+                                <span class="mini-js">JS</span>
+                                <small>JavaScript</small>
+                            </div>
+
+                            <div class="dashboard-course">
+                                <span class="mini-db">DB</span>
+                                <small>Database</small>
+                            </div>
+
+                            <div class="dashboard-course">
+                                <span class="mini-net">NET</span>
+                                <small>Networking</small>
+                            </div>
+
+                        </div>
+
+                        <div class="dashboard-bottom">
+                            <span>LEARN</span>
+                            <span>→</span>
+                            <span>PRACTISE</span>
+                            <span>→</span>
+                            <span>BUILD</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="floating-learning-card floating-card-one">
+                    <span class="floating-card-icon">01</span>
+                    <div>
+                        <strong>Understand</strong>
+                        <small>Learn the concepts</small>
+                    </div>
+                </div>
+
+                <div class="floating-learning-card floating-card-two">
+                    <span class="floating-card-icon">02</span>
+                    <div>
+                        <strong>Apply</strong>
+                        <small>Practise your skills</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="hub-intro section-space reveal">
+
+            <div class="hub-section-heading">
+                <span class="hub-label">ABOUT STUDENT HUB</span>
+
+                <h2>
+                    Knowledge becomes powerful when you
+                    <span>apply it.</span>
+                </h2>
+            </div>
+
+            <p>
+                Student Hub is a technology learning space designed
+                to support students and aspiring developers.
+
+                It brings together technical tutorials, practical
+                exercises, academic revision materials and
+                project-based learning.
+
+                Whether you are starting with HTML or exploring
+                databases, networking and software development,
+                the goal is to help you understand concepts and
+                develop practical skills.
+            </p>
+
+        </section>
+
+
+        <!-- LEARNING PATHS -->
+        <section class="hub-learning section-space"
+            id="learning-paths">
+
+            <div class="hub-section-heading centered reveal">
+                <span class="hub-label">EXPLORE YOUR LEARNING PATH</span>
+
+                <h2>
+                    What would you like to
+                    <span>learn?</span>
+                </h2>
+
+                <p>
+                    Choose an area and start developing your
+                    technical knowledge.
+                </p>
+            </div>
+
+
+            <div class="learning-path-grid">
+
+                <article class="learning-path-card reveal">
+
+                    <div class="path-icon purple-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/>
+                        </svg>
+                    </div>
+
+                    <span class="path-number">01 / PROGRAMMING</span>
+
+                    <h3>Programming Tutorials</h3>
+
+                    <p>
+                        Learn programming logic, syntax, variables,
+                        conditions, loops, functions and
+                        object-oriented programming.
+                    </p>
+
+                    <div class="path-topics">
+                        <span>C Programming</span>
+                        <span>JavaScript</span>
+                        <span>PHP</span>
+                        <span>Python</span>
+                    </div>
+
+                    <a href="#tutorials">
+                        Explore tutorials <span>↗</span>
+                    </a>
+
+                </article>
+
+
+                <article class="learning-path-card reveal">
+
+                    <div class="path-icon blue-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="3"/>
+                            <path d="M3 9h18M8 3v6m-1 5-2 2 2 2m4-4h4"/>
+                        </svg>
+                    </div>
+
+                    <span class="path-number">02 / WEB DEVELOPMENT</span>
+
+                    <h3>Web Development Lessons</h3>
+
+                    <p>
+                        Understand how websites work, from frontend
+                        interfaces to backend development, APIs
+                        and deployment.
+                    </p>
+
+                    <div class="path-topics">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Node.js</span>
+                    </div>
+
+                    <a href="#tutorials">
+                        Explore tutorials <span>↗</span>
+                    </a>
+
+                </article>
+
+
+                <article class="learning-path-card reveal">
+
+                    <div class="path-icon cyan-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                            <path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/>
+                            <path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/>
+                        </svg>
+                    </div>
+
+                    <span class="path-number">03 / DATABASES</span>
+
+                    <h3>Database Management</h3>
+
+                    <p>
+                        Learn database design, SQL queries,
+                        relationships, normalization and
+                        database administration.
+                    </p>
+
+                    <div class="path-topics">
+                        <span>SQL</span>
+                        <span>MySQL</span>
+                        <span>PostgreSQL</span>
+                        <span>ERD</span>
+                    </div>
+
+                    <a href="#tutorials">
+                        Explore tutorials <span>↗</span>
+                    </a>
+
+                </article>
+
+
+                <article class="learning-path-card reveal">
+
+                    <div class="path-icon orange-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="14" rx="2"/>
+                            <path d="M8 21h8m-4-4v4M7 8h4m-4 3h10"/>
+                        </svg>
+                    </div>
+
+                    <span class="path-number">04 / COMPUTER APPLICATIONS</span>
+
+                    <h3>Computer Applications</h3>
+
+                    <p>
+                        Explore operating systems, office applications,
+                        file management, productivity tools and
+                        digital skills.
+                    </p>
+
+                    <div class="path-topics">
+                        <span>MS Word</span>
+                        <span>Excel</span>
+                        <span>PowerPoint</span>
+                        <span>Windows</span>
+                    </div>
+
+                    <a href="#resources">
+                        Explore resources <span>↗</span>
+                    </a>
+
+                </article>
+
+
+                <article class="learning-path-card reveal">
+
+                    <div class="path-icon green-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="9" y="2" width="6" height="6" rx="1"/>
+                            <rect x="2" y="16" width="6" height="6" rx="1"/>
+                            <rect x="16" y="16" width="6" height="6" rx="1"/>
+                            <path d="M12 8v4M5 16v-4h14v4"/>
+                        </svg>
+                    </div>
+
+                    <span class="path-number">05 / NETWORKING</span>
+
+                    <h3>Networking Fundamentals</h3>
+
+                    <p>
+                        Understand computer networks, IP addresses,
+                        routers, switches, protocols and internet
+                        communication.
+                    </p>
+
+                    <div class="path-topics">
+                        <span>TCP/IP</span>
+                        <span>LAN</span>
+                        <span>WAN</span>
+                        <span>DNS</span>
+                    </div>
+
+                    <a href="#resources">
+                        Explore resources <span>↗</span>
+                    </a>
+
+                </article>
+
+
+                <article class="learning-path-card reveal">
+
+                    <div class="path-icon purple-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M7 8h10M7 12h10M7 16h6"/>
+                        </svg>
+                    </div>
+
+                    <span class="path-number">06 / PROJECT DEVELOPMENT</span>
+
+                    <h3>Student Projects</h3>
+
+                    <p>
+                        Learn through practical projects, system
+                        development, documentation, teamwork
+                        and problem-solving.
+                    </p>
+
+                    <div class="path-topics">
+                        <span>Websites</span>
+                        <span>Systems</span>
+                        <span>Databases</span>
+                        <span>Applications</span>
+                    </div>
+
+                    <a href="#student-projects">
+                        Explore projects <span>↗</span>
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED TUTORIALS -->
+        <section class="hub-tutorials section-space" id="tutorials">
+
+            <div class="hub-section-heading reveal">
+
+                <span class="hub-label">LEARN STEP BY STEP</span>
+
+                <h2>Featured <span>Tutorials</span></h2>
+
+                <p>
+                    Choose a tutorial and open its learning platform
+                    to read, practise and experiment.
+                </p>
+
+            </div>
+
+
+            <div class="tutorial-filter reveal">
+
+                <button class="tutorial-filter-btn active"
+                    data-filter="all">All Tutorials</button>
+
+                <button class="tutorial-filter-btn"
+                    data-filter="programming">Programming</button>
+
+                <button class="tutorial-filter-btn"
+                    data-filter="web">Web Development</button>
+
+                <button class="tutorial-filter-btn"
+                    data-filter="database">Database</button>
+
+                <button class="tutorial-filter-btn"
+                    data-filter="networking">Networking</button>
+
+            </div>
+
+
+            <div class="tutorial-grid">
+
+                <!-- HTML -->
+                <article class="tutorial-card reveal"
+                    data-category="web">
+
+                    <div class="tutorial-cover cover-html">
+                        <span>HTML</span>
+                        <small>01 / WEB DEVELOPMENT</small>
+                    </div>
+
+                    <div class="tutorial-info">
+
+                        <span class="tutorial-level">BEGINNER</span>
+
+                        <h3>Introduction to HTML</h3>
+
+                        <p>
+                            Understand HTML elements, document
+                            structure, headings, links, lists and forms.
+                        </p>
+
+                        <div class="tutorial-footer">
+                            <span>Web Development</span>
+
+                            <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"
+                                target="_blank" rel="noopener noreferrer">
+                                Explore Tutorial ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- CSS -->
+                <article class="tutorial-card reveal"
+                    data-category="web">
+
+                    <div class="tutorial-cover cover-css">
+                        <span>CSS</span>
+                        <small>02 / WEB DEVELOPMENT</small>
+                    </div>
+
+                    <div class="tutorial-info">
+
+                        <span class="tutorial-level intermediate">
+                            INTERMEDIATE
+                        </span>
+
+                        <h3>CSS & Responsive Design</h3>
+
+                        <p>
+                            Learn selectors, layouts, Flexbox, Grid,
+                            animations and responsive interfaces.
+                        </p>
+
+                        <div class="tutorial-footer">
+                            <span>Web Development</span>
+
+                            <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics"
+                                target="_blank" rel="noopener noreferrer">
+                                Explore Tutorial ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- JAVASCRIPT -->
+                <article class="tutorial-card reveal"
+                    data-category="programming">
+
+                    <div class="tutorial-cover cover-js">
+                        <span>JS</span>
+                        <small>03 / PROGRAMMING</small>
+                    </div>
+
+                    <div class="tutorial-info">
+
+                        <span class="tutorial-level beginner">
+                            BEGINNER
+                        </span>
+
+                        <h3>JavaScript Fundamentals</h3>
+
+                        <p>
+                            Explore variables, data types, operators,
+                            functions, arrays and DOM interaction.
+                        </p>
+
+                        <div class="tutorial-footer">
+                            <span>Programming</span>
+
+                            <a href="https://javascript.info/"
+                                target="_blank" rel="noopener noreferrer">
+                                Explore Tutorial ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- SQL -->
+                <article class="tutorial-card reveal"
+                    data-category="database">
+
+                    <div class="tutorial-cover cover-sql">
+                        <span>SQL</span>
+                        <small>04 / DATABASE MANAGEMENT</small>
+                    </div>
+
+                    <div class="tutorial-info">
+
+                        <span class="tutorial-level beginner">
+                            BEGINNER
+                        </span>
+
+                        <h3>Introduction to SQL</h3>
+
+                        <p>
+                            Learn CREATE, INSERT, SELECT, UPDATE,
+                            DELETE, filtering and sorting records.
+                        </p>
+
+                        <div class="tutorial-footer">
+                            <span>Database</span>
+
+                            <a href="https://sqlbolt.com/"
+                                target="_blank" rel="noopener noreferrer">
+                                Practise SQL ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- PHP -->
+                <article class="tutorial-card reveal"
+                    data-category="programming">
+
+                    <div class="tutorial-cover cover-php">
+                        <span>PHP</span>
+                        <small>05 / BACKEND DEVELOPMENT</small>
+                    </div>
+
+                    <div class="tutorial-info">
+
+                        <span class="tutorial-level intermediate">
+                            INTERMEDIATE
+                        </span>
+
+                        <h3>PHP Backend Basics</h3>
+
+                        <p>
+                            Understand server-side scripting,
+                            forms, sessions and database connections.
+                        </p>
+
+                        <div class="tutorial-footer">
+                            <span>Programming</span>
+
+                            <a href="https://www.w3schools.com/php/"
+                                target="_blank" rel="noopener noreferrer">
+                                Explore Tutorial ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- NETWORKING -->
+                <article class="tutorial-card reveal"
+                    data-category="networking">
+
+                    <div class="tutorial-cover cover-network">
+                        <span>NET</span>
+                        <small>06 / NETWORKING</small>
+                    </div>
+
+                    <div class="tutorial-info">
+
+                        <span class="tutorial-level beginner">
+                            BEGINNER
+                        </span>
+
+                        <h3>Networking Fundamentals</h3>
+
+                        <p>
+                            Explore IP addresses, routers, switches,
+                            network types and internet protocols.
+                        </p>
+
+                        <div class="tutorial-footer">
+                            <span>Networking</span>
+
+                            <a href="https://skillsforall.com/"
+                                target="_blank" rel="noopener noreferrer">
+                                Start Learning ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CODING PRACTICE -->
+        <section class="hub-practice section-space" id="practice">
+
+            <div class="hub-section-heading centered reveal">
+
+                <span class="hub-label">LEARN BY DOING</span>
+
+                <h2>Programming <span>Practice Lab</span></h2>
+
+                <p>
+                    Test your knowledge with interactive
+                    programming exercises.
+                </p>
+
+            </div>
+
+
+            <div class="practice-layout reveal">
+
+                <div class="practice-sidebar">
+
+                    <span class="practice-sidebar-label">
+                        EXERCISES
+                    </span>
+
+                    <button class="exercise-option active"
+                        data-exercise="html">
+                        <span class="exercise-icon">01</span>
+                        HTML Basics
+                    </button>
+
+                    <button class="exercise-option"
+                        data-exercise="css">
+                        <span class="exercise-icon">02</span>
+                        CSS Basics
+                    </button>
+
+                    <button class="exercise-option"
+                        data-exercise="javascript">
+                        <span class="exercise-icon">03</span>
+                        JavaScript Basics
+                    </button>
+
+                    <button class="exercise-option"
+                        data-exercise="sql">
+                        <span class="exercise-icon">04</span>
+                        SQL Basics
+                    </button>
+
+                </div>
+
+
+                <div class="practice-main">
+
+                    <div class="practice-header">
+
+                        <div>
+                            <span class="hub-label">
+                                INTERACTIVE EXERCISE
+                            </span>
+
+                            <h3 id="exerciseTitle">HTML Basics</h3>
+                        </div>
+
+                        <span class="exercise-level">BEGINNER</span>
+
+                    </div>
+
+
+                    <p class="exercise-question" id="exerciseQuestion">
+                        Which HTML element is used to create the largest heading?
+                    </p>
+
+
+                    <div class="exercise-options" id="exerciseOptions">
+
+                        <label class="answer-option">
+                            <input type="radio" name="exerciseAnswer" value="a">
+                            <span>A.</span>
+                            <code>&lt;head&gt;</code>
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="radio" name="exerciseAnswer" value="b">
+                            <span>B.</span>
+                            <code>&lt;h1&gt;</code>
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="radio" name="exerciseAnswer" value="c">
+                            <span>C.</span>
+                            <code>&lt;title&gt;</code>
+                        </label>
+
+                        <label class="answer-option">
+                            <input type="radio" name="exerciseAnswer" value="d">
+                            <span>D.</span>
+                            <code>&lt;p&gt;</code>
+                        </label>
+
+                    </div>
+
+
+                    <div class="exercise-feedback"
+                        id="exerciseFeedback" aria-live="polite">
+                        Select an answer and check your knowledge.
+                    </div>
+
+
+                    <div class="practice-actions">
+
+                        <button class="hub-btn hub-btn-primary"
+                            id="checkAnswer">
+                            Check Answer
+                        </button>
+
+                        <button class="hub-btn hub-btn-outline"
+                            id="nextQuestion">
+                            Next Exercise →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REVISION NOTES -->
+        <section class="hub-revision section-space" id="revision">
+
+            <div class="hub-section-heading reveal">
+
+                <span class="hub-label">ACADEMIC SUPPORT</span>
+
+                <h2>Revision & <span>Study Resources</span></h2>
+
+                <p>
+                    Organize your learning and prepare for assessments
+                    with structured materials.
+                </p>
+
+            </div>
+
+
+            <div class="revision-grid">
+
+                <article class="revision-card reveal">
+                    <div class="revision-icon">01</div>
+                    <div>
+                        <h3>Short Revision Notes</h3>
+                        <p>Concise explanations of key topics and definitions.</p>
+                        <a href="#resources">Explore resources ↗</a>
+                    </div>
+                </article>
+
+                <article class="revision-card reveal">
+                    <div class="revision-icon">02</div>
+                    <div>
+                        <h3>Worked Examples</h3>
+                        <p>Step-by-step solutions to technical and academic problems.</p>
+                        <a href="#practice">Practise now ↗</a>
+                    </div>
+                </article>
+
+                <article class="revision-card reveal">
+                    <div class="revision-icon">03</div>
+                    <div>
+                        <h3>Practice Questions</h3>
+                        <p>Test your understanding with exercises and quizzes.</p>
+                        <a href="#practice">Try exercises ↗</a>
+                    </div>
+                </article>
+
+                <article class="revision-card reveal">
+                    <div class="revision-icon">04</div>
+                    <div>
+                        <h3>Learning Resources</h3>
+                        <p>Useful documentation, tutorials and external references.</p>
+                        <a href="#resources">View resources ↗</a>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- STUDENT PROJECTS -->
+        <section class="hub-projects section-space"
+            id="student-projects">
+
+            <div class="hub-section-heading centered reveal">
+
+                <span class="hub-label">FROM LEARNING TO CREATION</span>
+
+                <h2>Student <span>Project Showcase</span></h2>
+
+                <p>
+                    Practical work that demonstrates creativity,
+                    problem-solving and technical skills.
+                </p>
+
+            </div>
+
+
+            <div class="student-project-grid">
+
+                <article class="student-project-card reveal">
+
+                    <div class="student-project-visual project-web">
+                        <span class="project-visual-code">&lt;HTML /&gt;</span>
+                        <div class="project-browser">
+                            <div></div><div></div><div></div>
+                        </div>
+                    </div>
+
+                    <div class="student-project-info">
+
+                        <span>WEB DEVELOPMENT</span>
+
+                        <h3>Personal Portfolio Website</h3>
+
+                        <p>
+                            A responsive website presenting skills,
+                            projects and technical interests.
+                        </p>
+
+                        <div class="experiment-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="student-project-card reveal">
+
+                    <div class="student-project-visual project-database">
+                        <span class="project-visual-code">DATABASE</span>
+
+                        <div class="database-cylinder">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <div class="student-project-info">
+
+                        <span>DATABASE SYSTEMS</span>
+
+                        <h3>Student Records System</h3>
+
+                        <p>
+                            A database application for organizing
+                            student information and academic records.
+                        </p>
+
+                        <div class="experiment-tags">
+                            <span>SQL</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="student-project-card reveal">
+
+                    <div class="student-project-visual project-management">
+                        <span class="project-visual-code">SYSTEM DESIGN</span>
+
+                        <div class="system-blocks">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <div class="student-project-info">
+
+                        <span>BUSINESS SYSTEMS</span>
+
+                        <h3>Business Management System</h3>
+
+                        <p>
+                            A project exploring business operations,
+                            inventory, sales and reporting.
+                        </p>
+
+                        <div class="experiment-tags">
+                            <span>Node.js</span>
+                            <span>SQL</span>
+                            <span>API</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXTERNAL LEARNING RESOURCES -->
+        <section class="hub-resources section-space" id="resources">
+
+            <div class="hub-section-heading reveal">
+
+                <span class="hub-label">CONTINUE LEARNING</span>
+
+                <h2>Useful Learning <span>Platforms</span></h2>
+
+                <p>
+                    Explore external platforms for documentation,
+                    courses and practical learning.
+                </p>
+
+            </div>
+
+
+            <div class="hub-resource-grid">
+
+                <a href="https://developer.mozilla.org/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hub-resource-card reveal">
+
+                    <span class="resource-symbol">MDN</span>
+
+                    <div>
+                        <h3>MDN Web Docs</h3>
+                        <p>HTML, CSS, JavaScript and web development documentation.</p>
+                    </div>
+
+                    <span class="resource-arrow">↗</span>
+
+                </a>
+
+
+                <a href="https://www.w3schools.com/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hub-resource-card reveal">
+
+                    <span class="resource-symbol">W3</span>
+
+                    <div>
+                        <h3>W3Schools</h3>
+                        <p>Beginner-friendly programming and web development tutorials.</p>
+                    </div>
+
+                    <span class="resource-arrow">↗</span>
+
+                </a>
+
+
+                <a href="https://www.freecodecamp.org/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hub-resource-card reveal">
+
+                    <span class="resource-symbol">FCC</span>
+
+                    <div>
+                        <h3>freeCodeCamp</h3>
+                        <p>Interactive programming lessons and practical projects.</p>
+                    </div>
+
+                    <span class="resource-arrow">↗</span>
+
+                </a>
+
+
+                <a href="https://www.sqlbolt.com/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hub-resource-card reveal">
+
+                    <span class="resource-symbol">SQL</span>
+
+                    <div>
+                        <h3>SQLBolt</h3>
+                        <p>Interactive SQL lessons and database exercises.</p>
+                    </div>
+
+                    <span class="resource-arrow">↗</span>
+
+                </a>
+
+
+                <a href="https://skillsforall.com/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hub-resource-card reveal">
+
+                    <span class="resource-symbol">CC</span>
+
+                    <div>
+                        <h3>Cisco Skills for All</h3>
+                        <p>Networking, cybersecurity and IT learning resources.</p>
+                    </div>
+
+                    <span class="resource-arrow">↗</span>
+
+                </a>
+
+
+                <a href="https://www.khanacademy.org/computing"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hub-resource-card reveal">
+
+                    <span class="resource-symbol">KA</span>
+
+                    <div>
+                        <h3>Khan Academy</h3>
+                        <p>Computer science and programming learning resources.</p>
+                    </div>
+
+                    <span class="resource-arrow">↗</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL CTA -->
+        <section class="hub-cta">
+
+            <div class="hub-cta-glow"></div>
+
+            <div class="reveal">
+
+                <span class="hub-label">
+                    YOUR NEXT STEP STARTS HERE
+                </span>
+
+                <h2>
+                    Don't just learn technology.
+                    <span>Build with it.</span>
+                </h2>
+
+                <p>
+                    Learn something new, practise what you know
+                    and turn your ideas into working projects.
+                </p>
+
+                <a href="projects.html"
+                    class="hub-btn hub-btn-primary">
+                    Explore Technology Projects ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="hub-footer">
+
+        <div class="hub-footer-main">
+
+            <a href="index.html" class="hub-brand">
+                <span class="hub-brand-icon">&lt;/&gt;</span>
+                PIKEEII<span>-TECH</span>
+            </a>
+
+            <p>
+                Technology, Business, Innovation and Digital Solutions.
+            </p>
+
+        </div>
+
+        <div class="hub-footer-bottom">
+
+            <p>© 2026 PIKEEII-TECH. All rights reserved.</p>
+
+            <p>Designed with purpose. Built through hands.</p>
+
+        </div>
+
+    </footer>
 
 </body>
 </html>
