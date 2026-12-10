@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inquiries | PIKEEII-TECH Admin</title>
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+    <script src="js/admin-inquiries.js" defer></script>
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar" id="sidebar">
+        <a href="admin-dashboard.html" class="admin-brand">PIKEEII-TECH<span>.</span></a>
+
+        <p class="sidebar-label">WORKSPACE</p>
+        <a href="admin-dashboard.html" class="side-link">▦ Overview</a>
+        <a href="admin-inquiries.html" class="side-link active">✉ All Inquiries</a>
+        <a href="admin-inquiries.html?status=new" class="side-link">◷ Pending</a>
+        <a href="admin-inquiries.html?status=in_progress" class="side-link">◉ In Progress</a>
+        <a href="admin-inquiries.html?status=closed" class="side-link">✓ Resolved</a>
+
+        <p class="sidebar-label">SYSTEM</p>
+        <a href="admin-dashboard.html#activity" class="side-link">▤ Activity Logs</a>
+        <button id="logoutButton" class="logout-button">↪ Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <button id="menuToggle" class="menu-button">☰</button>
+            <div>
+                <span class="top-label">COMMUNICATION MANAGEMENT</span>
+                <h1>All Inquiries</h1>
+            </div>
+        </header>
+
+        <section class="panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>Inquiry Inbox</h2>
+                    <p>Manage messages submitted through your website.</p>
+                </div>
+            </div>
+
+            <div class="toolbar">
+                <input type="search" id="searchInput"
+                    placeholder="Search name, email or subject...">
+
+                <select id="statusFilter">
+                    <option value="">All statuses</option>
+                    <option value="new">Pending</option>
+                    <option value="read">Read</option>
+                    <option value="in_progress">In Progress</option>
+                    <option value="replied">Replied</option>
+                    <option value="closed">Resolved</option>
+                </select>
+
+                <input type="date" id="dateFilter">
+                <button id="searchButton">Search</button>
+            </div>
+
+            <p id="inquiryMessage" class="activity-list" aria-live="polite"></p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Subject</th>
+                            <th>Status</th>
+                            <th>Received</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="inquiryTable">
+                        <tr><td colspan="6">Loading...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pagination">
+                <button id="previousPage">Previous</button>
+                <span id="pageInfo">Page 1</span>
+                <button id="nextPage">Next</button>
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            © 2026 PIKEEII-TECH. Administration System.
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>

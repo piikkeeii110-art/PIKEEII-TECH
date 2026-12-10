@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | PIKEEII-TECH</title>
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+    <script src="js/admin-dashboard.js" defer></script>
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar" id="sidebar">
+        <a href="admin-dashboard.html" class="admin-brand">
+            PIKEEII-TECH<span>.</span>
+        </a>
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <a href="admin-dashboard.html" class="side-link active">▦ Overview</a>
+        <a href="admin-inquiries.html" class="side-link">✉ All Inquiries</a>
+        <a href="admin-inquiries.html?status=new" class="side-link">◷ Pending</a>
+        <a href="admin-inquiries.html?status=in_progress" class="side-link">◉ In Progress</a>
+        <a href="admin-inquiries.html?status=closed" class="side-link">✓ Resolved</a>
+
+        <p class="sidebar-label">SYSTEM</p>
+        <a href="admin-dashboard.html#activity" class="side-link">▤ Activity Logs</a>
+        <button id="logoutButton" class="logout-button">↪ Logout</button>
+
+        <div class="sidebar-bottom">
+            <span class="online-dot"></span> Administrator session
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <button id="menuToggle" class="menu-button">☰</button>
+
+            <div>
+                <span class="top-label">PIKEEII-TECH / ADMIN</span>
+                <h1>Overview</h1>
+            </div>
+
+            <div class="admin-profile">
+                <div class="avatar">P</div>
+                <span id="adminName">Administrator</span>
+            </div>
+        </header>
+
+        <section class="welcome-banner">
+            <div>
+                <span class="top-label">ADMINISTRATION CENTER</span>
+                <h2>Welcome back!</h2>
+                <p>Here's what's happening with your communications.</p>
+            </div>
+            <div class="banner-decoration">✦</div>
+        </section>
+
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <span>Total Inquiries</span>
+                <strong id="totalCount">--</strong>
+                <small>All submissions</small>
+            </article>
+
+            <article class="stat-card">
+                <span>Pending</span>
+                <strong id="pendingCount">--</strong>
+                <small>Awaiting attention</small>
+            </article>
+
+            <article class="stat-card">
+                <span>In Progress</span>
+                <strong id="progressCount">--</strong>
+                <small>Currently being handled</small>
+            </article>
+
+            <article class="stat-card">
+                <span>Resolved</span>
+                <strong id="resolvedCount">--</strong>
+                <small>Completed inquiries</small>
+            </article>
+
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Recent Inquiries</h2>
+                    <p>Your latest website submissions.</p>
+                </div>
+                <a href="admin-inquiries.html" class="view-all">View all →</a>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sender</th>
+                            <th>Subject</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recentInquiries">
+                        <tr><td colspan="5">Loading inquiries...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel" id="activity">
+            <div class="panel-heading">
+                <div>
+                    <h2>System Activity</h2>
+                    <p>Recent administrator actions.</p>
+                </div>
+            </div>
+            <div id="activityList" class="activity-list">
+                Loading activity...
+            </div>
+        </section>
+
+        <footer class="dashboard-footer">
+            © 2026 PIKEEII-TECH. Administration System.
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>

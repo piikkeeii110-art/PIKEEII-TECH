@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inquiry Details | PIKEEII-TECH</title>
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+    <script src="js/admin-message.js" defer></script>
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar" id="sidebar">
+        <a href="admin-dashboard.html" class="admin-brand">PIKEEII-TECH<span>.</span></a>
+
+        <p class="sidebar-label">WORKSPACE</p>
+        <a href="admin-dashboard.html" class="side-link">▦ Overview</a>
+        <a href="admin-inquiries.html" class="side-link active">✉ All Inquiries</a>
+
+        <button id="logoutButton" class="logout-button">↪ Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <button id="menuToggle" class="menu-button">☰</button>
+            <div>
+                <span class="top-label">INQUIRY MANAGEMENT</span>
+                <h1>Message Details</h1>
+            </div>
+            <a href="admin-inquiries.html" class="view-all">← Back to inbox</a>
+        </header>
+
+        <section class="panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h2 id="messageSubject">Loading message...</h2>
+                    <p id="messageDate"></p>
+                </div>
+                <span id="messageStatus" class="status"></span>
+            </div>
+
+            <div class="message-details">
+                <p><strong>Sender:</strong> <span id="senderName"></span></p>
+                <p><strong>Email:</strong> <span id="senderEmail"></span></p>
+            </div>
+
+            <div class="message-body" id="messageBody"></div>
+
+            <div class="form-group">
+                <label for="statusSelect">Update inquiry status</label>
+                <select id="statusSelect">
+                    <option value="new">Pending</option>
+                    <option value="read">Read</option>
+                    <option value="in_progress">In Progress</option>
+                    <option value="replied">Replied</option>
+                    <option value="closed">Resolved</option>
+                </select>
+                <button id="updateStatusButton" class="toolbar-button">Update Status</button>
+            </div>
+
+            <div class="reply-section">
+                <h2>Conversation History</h2>
+                <div id="replyHistory">Loading replies...</div>
+
+                <h2>Write a Reply</h2>
+                <textarea id="replyMessage" rows="7"
+                    placeholder="Write your response here..."></textarea>
+
+                <button id="sendReplyButton" class="toolbar-button">
+                    Send Reply →
+                </button>
+
+                <p id="messageFeedback" aria-live="polite"></p>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,547 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b14">
+
+    <title>Blog | PIKEEII-TECH</title>
+
+    <link rel="stylesheet" href="css/blog.css">
+    <script src="js/blog.js" defer></script>
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="noise-overlay"></div>
+
+    <!-- NAVIGATION -->
+    <header class="blog-header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">P</span>
+                <span>PIKEEII<span class="accent">-TECH</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="tools.html">Tools</a></li>
+                <li><a href="ai-lab.html">AI Lab</a></li>
+                <li><a href="student-hub.html">Student Hub</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="contact.html" class="nav-contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="blog-hero">
+
+            <div class="hero-content reveal">
+
+                <div class="eyebrow">
+                    <span class="live-dot"></span>
+                    IDEAS • KNOWLEDGE • INNOVATION
+                </div>
+
+                <h1>
+                    The Technology
+                    <span class="gradient-text">Journal.</span>
+                </h1>
+
+                <p>
+                    Exploring technology, sharing knowledge and documenting
+                    the journey of building digital solutions.
+                    Discover programming tips, development tutorials,
+                    business innovation and the future of AI.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#articles" class="btn-primary">
+                        Explore Articles
+                        <span>↗</span>
+                    </a>
+
+                    <a href="#categories" class="btn-secondary">
+                        Browse Categories
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>07</strong>
+                        <span>Content Areas</span>
+                    </div>
+
+                    <div>
+                        <strong>∞</strong>
+                        <span>Ideas to Explore</span>
+                    </div>
+
+                    <div>
+                        <strong>01</strong>
+                        <span>Innovation Mindset</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- FEATURED VISUAL -->
+            <div class="hero-visual reveal">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="visual-card">
+                    <div class="visual-top">
+                        <span class="window-dots">
+                            <i></i><i></i><i></i>
+                        </span>
+                        <span>TECH JOURNAL / 2026</span>
+                    </div>
+
+                    <div class="code-visual">
+                        <span class="code-muted">// Think. Create. Innovate.</span>
+                        <p><span class="code-purple">const</span> ideas = <span class="code-blue">[]</span>;</p>
+                        <p><span class="code-purple">function</span> <span class="code-green">buildFuture</span>() {</p>
+                        <p class="indent">learn();</p>
+                        <p class="indent">experiment();</p>
+                        <p class="indent">createSolutions();</p>
+                        <p>}</p>
+                        <p class="code-cursor">buildFuture();</p>
+                    </div>
+
+                    <div class="visual-footer">
+                        <span>● SYSTEM ACTIVE</span>
+                        <span>PIKEEII-TECH</span>
+                    </div>
+                </div>
+
+                <div class="floating-tag tag-one">01 / TECHNOLOGY</div>
+                <div class="floating-tag tag-two">02 / INNOVATION</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORY SECTION -->
+        <section class="categories-section" id="categories">
+
+            <div class="section-heading reveal">
+                <div>
+                    <span class="section-label">EXPLORE THE JOURNAL</span>
+                    <h2>Topics & <span class="gradient-text">Interests</span></h2>
+                </div>
+                <p>
+                    Different perspectives. One technology-driven space.
+                </p>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-card reveal" data-filter="technology">
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h10M7 13h6"/></svg>
+                    </span>
+                    <strong>Technology</strong>
+                    <small>Articles and digital trends</small>
+                </button>
+
+                <button class="category-card reveal" data-filter="programming">
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg>
+                    </span>
+                    <strong>Programming</strong>
+                    <small>Code, logic and development</small>
+                </button>
+
+                <button class="category-card reveal" data-filter="tutorials">
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 5v16M8 7h8M8 11h7"/></svg>
+                    </span>
+                    <strong>Tutorials</strong>
+                    <small>Step-by-step learning</small>
+                </button>
+
+                <button class="category-card reveal" data-filter="business">
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12h18M10 12v2h4v-2"/></svg>
+                    </span>
+                    <strong>Business</strong>
+                    <small>Ideas and digital solutions</small>
+                </button>
+
+                <button class="category-card reveal" data-filter="ai">
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="5"/></svg>
+                    </span>
+                    <strong>Artificial Intelligence</strong>
+                    <small>AI tools and developments</small>
+                </button>
+
+                <button class="category-card reveal" data-filter="experiences">
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0M19 4v4m-2-2h4"/></svg>
+                    </span>
+                    <strong>Experiences</strong>
+                    <small>Lessons from the journey</small>
+                </button>
+
+                <button class="category-card reveal" data-filter="updates">
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15l4-5 3 2 5-7"/></svg>
+                    </span>
+                    <strong>Project Updates</strong>
+                    <small>Building and progress reports</small>
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- ARTICLES -->
+        <section class="articles-section" id="articles">
+
+            <div class="section-heading reveal">
+                <div>
+                    <span class="section-label">THE LATEST THINKING</span>
+                    <h2>Explore <span class="gradient-text">Articles</span></h2>
+                </div>
+
+                <span class="article-count" id="articleCount">
+                    8 ARTICLES
+                </span>
+            </div>
+
+            <div class="article-toolbar reveal">
+
+                <div class="search-box">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="7"/>
+                        <path d="m16 16 5 5"/>
+                    </svg>
+
+                    <input type="search" id="articleSearch"
+                        placeholder="Search articles..." aria-label="Search articles">
+                </div>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="technology">Technology</button>
+                    <button class="filter-btn" data-filter="programming">Programming</button>
+                    <button class="filter-btn" data-filter="ai">AI</button>
+                    <button class="filter-btn" data-filter="business">Business</button>
+                    <button class="filter-btn" data-filter="updates">Updates</button>
+                </div>
+
+            </div>
+
+
+            <div class="featured-article reveal">
+
+                <div class="featured-image featured-art">
+                    <span class="art-label">FEATURED STORY</span>
+                    <div class="art-circle circle-a"></div>
+                    <div class="art-circle circle-b"></div>
+                    <div class="art-center">TECH<span>+</span></div>
+                    <div class="art-bottom">THE DIGITAL FUTURE</div>
+                </div>
+
+                <div class="featured-content">
+                    <div class="article-meta">
+                        <span>TECHNOLOGY</span>
+                        <span>FEATURED</span>
+                    </div>
+
+                    <h3>Understanding How the Internet Works</h3>
+
+                    <p>
+                        From browsers and servers to DNS, IP addresses and
+                        data packets. Discover what happens behind the
+                        scenes when you visit a website.
+                    </p>
+
+                    <div class="article-author">
+                        <span class="author-avatar">P</span>
+                        <span>PIKEEII-TECH</span>
+                        <span>•</span>
+                        <span>Beginner friendly</span>
+                    </div>
+
+                    <a href="#" class="read-link" data-read="Understanding How the Internet Works">
+                        Read featured article <span>↗</span>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="article-grid" id="articleGrid">
+
+                <article class="article-card reveal" data-category="programming">
+                    <div class="article-image art-html">
+                        <span class="art-symbol">&lt;/&gt;</span>
+                        <span class="image-category">PROGRAMMING</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta"><span>WEB DEVELOPMENT</span><span>01</span></div>
+                        <h3>HTML, CSS and JavaScript: Understanding Their Roles</h3>
+                        <p>Learn how the three core technologies work together to create interactive websites.</p>
+                        <div class="article-bottom">
+                            <span>Beginner guide</span>
+                            <a href="#" class="read-link" data-read="HTML, CSS and JavaScript: Understanding Their Roles">Read more ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card reveal" data-category="technology">
+                    <div class="article-image art-backend">
+                        <span class="art-symbol">{ }</span>
+                        <span class="image-category">TECHNOLOGY</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta"><span>WEB ARCHITECTURE</span><span>02</span></div>
+                        <h3>Frontend vs Backend: What Happens Behind a Website?</h3>
+                        <p>Explore the relationship between the user interface, server logic and databases.</p>
+                        <div class="article-bottom">
+                            <span>Development</span>
+                            <a href="#" class="read-link" data-read="Frontend vs Backend: What Happens Behind a Website?">Read more ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card reveal" data-category="ai">
+                    <div class="article-image art-ai">
+                        <span class="art-symbol">AI</span>
+                        <span class="image-category">ARTIFICIAL INTELLIGENCE</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta"><span>AI EXPLORATION</span><span>03</span></div>
+                        <h3>How Artificial Intelligence Is Changing Software Development</h3>
+                        <p>Discover how AI tools can support coding, testing, automation and problem-solving.</p>
+                        <div class="article-bottom">
+                            <span>AI insights</span>
+                            <a href="#" class="read-link" data-read="How Artificial Intelligence Is Changing Software Development">Read more ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card reveal" data-category="business">
+                    <div class="article-image art-business">
+                        <span class="art-symbol">BMS</span>
+                        <span class="image-category">BUSINESS</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta"><span>BUSINESS SYSTEMS</span><span>04</span></div>
+                        <h3>Why Businesses Need Management Information Systems</h3>
+                        <p>Understand how digital systems help businesses manage operations, information and decisions.</p>
+                        <div class="article-bottom">
+                            <span>Business innovation</span>
+                            <a href="#" class="read-link" data-read="Why Businesses Need Management Information Systems">Read more ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card reveal" data-category="tutorials">
+                    <div class="article-image art-database">
+                        <span class="art-symbol">SQL</span>
+                        <span class="image-category">TUTORIALS</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta"><span>DATABASES</span><span>05</span></div>
+                        <h3>Getting Started With SQL and Database Management</h3>
+                        <p>Learn about tables, records, queries and how applications store information.</p>
+                        <div class="article-bottom">
+                            <span>Practical learning</span>
+                            <a href="#" class="read-link" data-read="Getting Started With SQL and Database Management">Read more ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card reveal" data-category="updates">
+                    <div class="article-image art-project">
+                        <span class="art-symbol">01 → ∞</span>
+                        <span class="image-category">PROJECT UPDATES</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta"><span>BUILDING IN PUBLIC</span><span>06</span></div>
+                        <h3>Building BMS v2.0: From Idea to Business Solution</h3>
+                        <p>Follow the development journey of a multi-module Business Management System.</p>
+                        <div class="article-bottom">
+                            <span>Development log</span>
+                            <a href="#" class="read-link" data-read="Building BMS v2.0: From Idea to Business Solution">Read more ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card reveal" data-category="experiences">
+                    <div class="article-image art-journey">
+                        <span class="art-symbol">LEARN.</span>
+                        <span class="image-category">EXPERIENCES</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta"><span>PERSONAL JOURNEY</span><span>07</span></div>
+                        <h3>Learning to Build Technology, One Project at a Time</h3>
+                        <p>Lessons, challenges and discoveries from learning software development.</p>
+                        <div class="article-bottom">
+                            <span>Personal experience</span>
+                            <a href="#" class="read-link" data-read="Learning to Build Technology, One Project at a Time">Read more ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="empty-state" id="emptyState" hidden>
+                No articles found. Try another search or category.
+            </p>
+
+        </section>
+
+
+        <!-- PUBLISHING PHILOSOPHY -->
+        <section class="publishing-section reveal">
+
+            <div class="publishing-card">
+                <div class="publishing-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 3v18M3 12h18"/>
+                        <path d="m5 5 14 14M19 5 5 19"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <span class="section-label">THE PIKEEII-TECH APPROACH</span>
+                    <h2>Learn. Build. <span class="gradient-text">Share.</span></h2>
+                    <p>
+                        Technology becomes more meaningful when knowledge
+                        is shared. This journal documents ideas, experiments,
+                        lessons and solutions along the development journey.
+                    </p>
+                </div>
+
+                <a href="projects.html" class="btn-primary">Explore Projects ↗</a>
+            </div>
+
+        </section>
+
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter-section reveal" id="newsletter">
+
+            <div class="newsletter-content">
+                <span class="section-label">STAY CONNECTED</span>
+                <h2>Ideas worth <span class="gradient-text">following.</span></h2>
+                <p>
+                    Stay connected with technology articles, programming
+                    insights and project development updates.
+                </p>
+
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="newsletterEmail"
+                        placeholder="Enter your email address" required>
+                    <button type="submit">Join the Journal <span>↗</span></button>
+                </form>
+
+                <p class="form-message" id="formMessage" aria-live="polite"></p>
+                <small>This demo does not send or store email addresses.</small>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="blog-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">P</span>
+                    <span>PIKEEII<span class="accent">-TECH</span></span>
+                </a>
+
+                <p>
+                    Technology, Business, Innovation and Digital Solutions.
+                    Exploring ideas and building the future through technology.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="tools.html">Tools</a>
+                <a href="ai-lab.html">AI Lab</a>
+                <a href="student-hub.html">Student Hub</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Journal</h4>
+                <a href="#articles">Latest Articles</a>
+                <a href="#categories">Categories</a>
+                <a href="#newsletter">Stay Connected</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <a href="contact.html">Contact</a>
+                <a href="projects.html">My Work</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 PIKEEII-TECH. All rights reserved.</span>
+            <span>Designed with purpose. Built through hands.</span>
+        </div>
+
+    </footer>
+
+
+    <!-- ARTICLE PREVIEW MODAL -->
+    <div class="article-modal" id="articleModal"
+        role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose"
+                aria-label="Close article preview">×</button>
+
+            <span class="section-label">ARTICLE PREVIEW</span>
+            <h2 id="modalTitle">Article title</h2>
+
+            <p id="modalDescription">
+                Article preview content.
+            </p>
+
+            <p class="modal-note">
+                This article is a preview. Publish a full article page
+                when its content is ready.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore developer tools, coding resources and useful utilities at PIKEEII-TECH.">
+    <title>Developer Tools | PIKEEII-TECH</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tools.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/tools.js" defer></script>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="tools-nav">
+    <a href="index.html" class="brand">
+        <span class="brand-symbol">&lt;/&gt;</span>
+        PIKEEII<span>-TECH</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="tools.html" class="active">Tools</a>
+        <a href="ai-lab.html">AI Lab</a>
+        <a href="student-hub.html">Student Hub</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<main>
+
+    <!-- HERO -->
+    <section class="tools-hero">
+        <div class="hero-glow glow-one"></div>
+        <div class="hero-glow glow-two"></div>
+
+        <div class="hero-content reveal">
+            <span class="section-label">PIKEEII-TECH / DEVELOPER RESOURCES</span>
+
+            <h1>
+                Your Digital
+                <span>Toolbox.</span>
+            </h1>
+
+            <p>
+                A collection of useful tools, coding resources and digital utilities
+                designed to make development easier, faster and more productive.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#tool-library" class="tool-btn primary-btn">Explore Tools</a>
+                <a href="#quick-tools" class="tool-btn secondary-btn">Try Quick Tools</a>
+            </div>
+
+            <div class="hero-stats">
+                <div><strong>09+</strong><small>Tool Categories</small></div>
+                <div><strong>03</strong><small>Built-in Utilities</small></div>
+                <div><strong>∞</strong><small>Learning Possibilities</small></div>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal">
+            <div class="floating-code code-top">
+                <span>HTML</span> &lt;div&gt;Hello World&lt;/div&gt;
+            </div>
+
+            <div class="tool-orbit">
+                <div class="orbit-ring ring-one"></div>
+                <div class="orbit-ring ring-two"></div>
+
+                <div class="orbit-center">&lt;/&gt;</div>
+                <div class="orbit-icon icon-html">HTML</div>
+                <div class="orbit-icon icon-css">CSS</div>
+                <div class="orbit-icon icon-js">JS</div>
+                <div class="orbit-icon icon-php">PHP</div>
+            </div>
+
+            <div class="floating-code code-bottom">
+                <span>JS</span> console.log("Build something great");
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TOOL LIBRARY -->
+    <section class="tool-library section-padding" id="tool-library">
+
+        <div class="section-heading reveal">
+            <span class="section-label">EXPLORE THE COLLECTION</span>
+            <h2>Developer <span>Tool Library</span></h2>
+            <p>Find the right resource for your next development task.</p>
+        </div>
+
+        <div class="tool-search reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m16 16 5 5"></path>
+            </svg>
+            <input type="search" id="toolSearch"
+                   placeholder="Search tools, resources or categories...">
+        </div>
+
+        <div class="filter-list reveal" id="filterList">
+            <button class="filter-btn active" data-filter="all">All Tools</button>
+            <button class="filter-btn" data-filter="html-css">HTML & CSS</button>
+            <button class="filter-btn" data-filter="javascript">JavaScript</button>
+            <button class="filter-btn" data-filter="php">PHP</button>
+            <button class="filter-btn" data-filter="sql">SQL</button>
+            <button class="filter-btn" data-filter="formatters">Formatters</button>
+            <button class="filter-btn" data-filter="pdf">PDF Utilities</button>
+            <button class="filter-btn" data-filter="calculators">Calculators</button>
+            <button class="filter-btn" data-filter="learning">Learning</button>
+        </div>
+
+        <div class="tools-grid" id="toolsGrid">
+
+            <!-- HTML AND CSS -->
+            <article class="tool-card reveal" data-category="html-css">
+                <div class="card-top">
+                    <div class="tool-icon html-icon">H</div>
+                    <span class="tool-type">DEVELOPMENT</span>
+                </div>
+                <h3>HTML & CSS Tools</h3>
+                <p>Resources for building, styling and designing modern websites.</p>
+                <div class="tool-tags"><span>HTML</span><span>CSS</span><span>UI Design</span></div>
+                <a href="https://developer.mozilla.org/en-US/docs/Web" target="_blank" rel="noopener">Explore resources <span>↗</span></a>
+            </article>
+
+            <!-- JAVASCRIPT -->
+            <article class="tool-card reveal" data-category="javascript">
+                <div class="card-top">
+                    <div class="tool-icon js-icon">JS</div>
+                    <span class="tool-type">PROGRAMMING</span>
+                </div>
+                <h3>JavaScript Utilities</h3>
+                <p>Explore JavaScript documentation, testing tools and coding utilities.</p>
+                <div class="tool-tags"><span>JavaScript</span><span>DOM</span><span>ES6+</span></div>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">Explore resources <span>↗</span></a>
+            </article>
+
+            <!-- PHP -->
+            <article class="tool-card reveal" data-category="php">
+                <div class="card-top">
+                    <div class="tool-icon php-icon">PHP</div>
+                    <span class="tool-type">BACKEND</span>
+                </div>
+                <h3>PHP Resources</h3>
+                <p>Learn server-side programming, PHP syntax and backend development.</p>
+                <div class="tool-tags"><span>PHP</span><span>Backend</span><span>Server</span></div>
+                <a href="https://www.php.net/manual/en/" target="_blank" rel="noopener">Explore resources <span>↗</span></a>
+            </article>
+
+            <!-- SQL -->
+            <article class="tool-card reveal" data-category="sql">
+                <div class="card-top">
+                    <div class="tool-icon sql-icon">DB</div>
+                    <span class="tool-type">DATABASE</span>
+                </div>
+                <h3>SQL Tools</h3>
+                <p>Practice database queries, understand relationships and manage data.</p>
+                <div class="tool-tags"><span>SQL</span><span>MySQL</span><span>Database</span></div>
+                <a href="https://sqlbolt.com/" target="_blank" rel="noopener">Practice SQL <span>↗</span></a>
+            </article>
+
+            <!-- FORMATTERS -->
+            <article class="tool-card reveal" data-category="formatters">
+                <div class="card-top">
+                    <div class="tool-icon format-icon">{ }</div>
+                    <span class="tool-type">CODE QUALITY</span>
+                </div>
+                <h3>Code Formatters</h3>
+                <p>Format and organize code to improve readability and consistency.</p>
+                <div class="tool-tags"><span>Prettier</span><span>JSON</span><span>Code</span></div>
+                <a href="https://prettier.io/playground/" target="_blank" rel="noopener">Format code <span>↗</span></a>
+            </article>
+
+            <!-- PDF -->
+            <article class="tool-card reveal" data-category="pdf">
+                <div class="card-top">
+                    <div class="tool-icon pdf-icon">PDF</div>
+                    <span class="tool-type">DOCUMENTS</span>
+                </div>
+                <h3>PDF Utilities</h3>
+                <p>Useful resources for converting, merging, compressing and managing PDFs.</p>
+                <div class="tool-tags"><span>PDF</span><span>Documents</span><span>Convert</span></div>
+                <a href="https://tools.pdf24.org/en/" target="_blank" rel="noopener">Explore PDF tools <span>↗</span></a>
+            </article>
+
+            <!-- CALCULATORS -->
+            <article class="tool-card reveal" data-category="calculators">
+                <div class="card-top">
+                    <div class="tool-icon calc-icon">±</div>
+                    <span class="tool-type">PRODUCTIVITY</span>
+                </div>
+                <h3>Calculators</h3>
+                <p>Quick calculations for everyday tasks, projects and development work.</p>
+                <div class="tool-tags"><span>Math</span><span>Numbers</span><span>Utility</span></div>
+                <a href="#quick-tools">Use calculator <span>↓</span></a>
+            </article>
+
+            <!-- DEVELOPER RESOURCES -->
+            <article class="tool-card reveal" data-category="learning">
+                <div class="card-top">
+                    <div class="tool-icon dev-icon">DEV</div>
+                    <span class="tool-type">DEVELOPMENT</span>
+                </div>
+                <h3>Developer Resources</h3>
+                <p>Discover documentation, programming references and development platforms.</p>
+                <div class="tool-tags"><span>GitHub</span><span>APIs</span><span>Docs</span></div>
+                <a href="https://github.com/" target="_blank" rel="noopener">Explore GitHub <span>↗</span></a>
+            </article>
+
+            <!-- LEARNING -->
+            <article class="tool-card reveal" data-category="learning">
+                <div class="card-top">
+                    <div class="tool-icon learn-icon">LEARN</div>
+                    <span class="tool-type">EDUCATION</span>
+                </div>
+                <h3>Online Learning</h3>
+                <p>Learn programming, improve technical skills and explore new technologies.</p>
+                <div class="tool-tags"><span>Courses</span><span>Tutorials</span><span>Skills</span></div>
+                <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener">Start learning <span>↗</span></a>
+            </article>
+
+        </div>
+
+        <p class="no-results" id="noResults">No tools found. Try another search.</p>
+    </section>
+
+
+    <!-- QUICK TOOLS -->
+    <section class="quick-tools section-padding" id="quick-tools">
+        <div class="section-heading reveal">
+            <span class="section-label">TRY THEM DIRECTLY</span>
+            <h2>Quick <span>Utilities</span></h2>
+            <p>Small tools built into PIKEEII-TECH. No external website required.</p>
+        </div>
+
+        <div class="utilities-grid">
+
+            <!-- TEXT TOOL -->
+            <div class="utility-card reveal">
+                <div class="utility-heading">
+                    <div class="tool-icon format-icon">Aa</div>
+                    <div>
+                        <h3>Text Formatter</h3>
+                        <p>Transform text instantly.</p>
+                    </div>
+                </div>
+
+                <textarea id="textInput" placeholder="Type or paste your text here..."></textarea>
+
+                <div class="utility-actions">
+                    <button data-text-action="upper">UPPERCASE</button>
+                    <button data-text-action="lower">lowercase</button>
+                    <button data-text-action="title">Title Case</button>
+                    <button data-text-action="clear">Clear</button>
+                </div>
+
+                <div class="utility-footer">
+                    <span id="textCount">0 characters</span>
+                    <button class="copy-btn" id="copyText">Copy text</button>
+                </div>
+            </div>
+
+
+            <!-- JSON FORMATTER -->
+            <div class="utility-card reveal">
+                <div class="utility-heading">
+                    <div class="tool-icon js-icon">{ }</div>
+                    <div>
+                        <h3>JSON Formatter</h3>
+                        <p>Validate and format JSON data.</p>
+                    </div>
+                </div>
+
+                <textarea id="jsonInput" class="code-textarea"
+                    placeholder='{"name":"PIKEEII-TECH","type":"Technology"}'></textarea>
+
+                <div class="utility-actions">
+                    <button id="formatJson">Format JSON</button>
+                    <button id="minifyJson">Minify</button>
+                    <button id="clearJson">Clear</button>
+                </div>
+
+                <div class="utility-footer">
+                    <span id="jsonStatus">Ready for input</span>
+                    <button class="copy-btn" id="copyJson">Copy JSON</button>
+                </div>
+            </div>
+
+
+            <!-- CALCULATOR -->
+            <div class="utility-card calculator-card reveal">
+                <div class="utility-heading">
+                    <div class="tool-icon calc-icon">±</div>
+                    <div>
+                        <h3>Basic Calculator</h3>
+                        <p>Perform quick calculations.</p>
+                    </div>
+                </div>
+
+                <input type="text" id="calcDisplay" class="calc-display"
+                    placeholder="0" readonly aria-label="Calculator display">
+
+                <div class="calculator-buttons">
+                    <button class="calc-clear" data-calc="clear">AC</button>
+                    <button data-calc="delete">DEL</button>
+                    <button data-calc="operator" data-value="/">÷</button>
+                    <button data-calc="operator" data-value="*">×</button>
+
+                    <button data-calc="number" data-value="7">7</button>
+                    <button data-calc="number" data-value="8">8</button>
+                    <button data-calc="number" data-value="9">9</button>
+                    <button data-calc="operator" data-value="-">−</button>
+
+                    <button data-calc="number" data-value="4">4</button>
+                    <button data-calc="number" data-value="5">5</button>
+                    <button data-calc="number" data-value="6">6</button>
+                    <button data-calc="operator" data-value="+">+</button>
+
+                    <button data-calc="number" data-value="1">1</button>
+                    <button data-calc="number" data-value="2">2</button>
+                    <button data-calc="number" data-value="3">3</button>
+                    <button class="calc-equals" data-calc="equals">=</button>
+
+                    <button class="zero-btn" data-calc="number" data-value="0">0</button>
+                    <button data-calc="number" data-value=".">.</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- LEARNING SECTION -->
+    <section class="learning-section section-padding">
+        <div class="learning-content reveal">
+            <span class="section-label">KEEP BUILDING YOUR SKILLS</span>
+            <h2>Learn. Experiment. <span>Create.</span></h2>
+            <p>
+                Technology keeps evolving. Explore new programming languages,
+                understand how systems work and turn what you learn into real projects.
+            </p>
+            <a href="https://developer.mozilla.org/" target="_blank" rel="noopener"
+               class="tool-btn primary-btn">Explore Documentation ↗</a>
+        </div>
+
+        <div class="learning-decoration reveal">
+            <div class="learning-symbol">&lt;/&gt;</div>
+            <span>THINK</span>
+            <span>BUILD</span>
+            <span>INNOVATE</span>
+        </div>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="tools-footer">
+    <div class="footer-brand">
+        <a href="index.html" class="brand">
+            <span class="brand-symbol">&lt;/&gt;</span>
+            PIKEEII<span>-TECH</span>
+        </a>
+        <p>Technology, Business, Innovation and Digital Solutions.</p>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 PIKEEII-TECH. All rights reserved.</p>
+        <p>Designed with purpose. Built through hands.</p>
+    </div>
+</footer>
+
+</body>
+</html>

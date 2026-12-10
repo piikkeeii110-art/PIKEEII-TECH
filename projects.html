@@ -1,0 +1,971 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore software development, business systems, mobile applications and experimental projects by PIKEEII-TECH.">
+
+    <title>Projects | PIKEEII-TECH</title>
+
+    <!-- Shared and Projects CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projects.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <nav class="navbar">
+
+        <a href="index.html" class="brand">
+            PIKEEII-TECH<span>.</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="tools.html">Tools</a>
+            <a href="ai-lab.html">AI Lab</a>
+            <a href="student-hub.html">Student Hub</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+
+            <svg viewBox="0 0 24 24" width="25" height="25"
+                 fill="none" stroke="currentColor"
+                 stroke-width="2">
+                <path d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+
+        </button>
+
+    </nav>
+
+
+    <!-- =========================
+         PROJECTS HERO
+    ========================== -->
+
+    <header class="projects-hero">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                <span class="status-dot"></span>
+                OUR DEVELOPMENT SPACE
+            </span>
+
+            <h1>
+                Ideas into
+                <span>Digital Solutions.</span>
+            </h1>
+
+            <p>
+                Explore software development projects,
+                business management systems, mobile
+                applications and experimental technologies.
+
+                Every project represents an idea,
+                a challenge and an opportunity to innovate.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#project-gallery" class="btn-primary">
+                    Explore Projects
+
+                    <svg viewBox="0 0 24 24"
+                         width="19" height="19"
+                         fill="none" stroke="currentColor"
+                         stroke-width="2">
+                        <path d="M5 12h14m-7-7 7 7-7 7"/>
+                    </svg>
+                </a>
+
+                <a href="contact.html" class="btn-outline">
+                    Start a Collaboration
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <strong>08</strong>
+                    <span>Project Areas</span>
+                </div>
+
+                <div>
+                    <strong>06+</strong>
+                    <span>Technologies</span>
+                </div>
+
+                <div>
+                    <strong>01</strong>
+                    <span>Innovation Mindset</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-decoration">
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+            <div class="code-window">
+
+                <div class="window-top">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <pre><code>
+const innovation = {
+    ideas: "Unlimited",
+    development: true,
+    creativity: true,
+    future: "Building..."
+};
+
+build(innovation);
+                </code></pre>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- =========================
+             PROJECT CATEGORIES
+        ========================== -->
+
+        <section class="category-section">
+
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE OUR WORK</span>
+
+                <h2>Project Categories</h2>
+
+                <p>
+                    Discover different areas of software
+                    development and digital innovation.
+                </p>
+            </div>
+
+
+            <div class="category-grid">
+
+                <button class="category-card active"
+                        data-filter="all">
+
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="7" height="7" rx="1"/>
+                            <rect x="14" y="3" width="7" height="7" rx="1"/>
+                            <rect x="3" y="14" width="7" height="7" rx="1"/>
+                            <rect x="14" y="14" width="7" height="7" rx="1"/>
+                        </svg>
+                    </span>
+
+                    <strong>All Projects</strong>
+                    <span>Explore everything</span>
+
+                </button>
+
+
+                <button class="category-card"
+                        data-filter="web">
+
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="3" y="4" width="18" height="16" rx="2"/>
+                            <path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>
+                        </svg>
+                    </span>
+
+                    <strong>Web Development</strong>
+                    <span>Websites and platforms</span>
+
+                </button>
+
+
+                <button class="category-card"
+                        data-filter="desktop">
+
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="14" rx="2"/>
+                            <path d="M8 21h8m-4-4v4"/>
+                        </svg>
+                    </span>
+
+                    <strong>Desktop Apps</strong>
+                    <span>Computer applications</span>
+
+                </button>
+
+
+                <button class="category-card"
+                        data-filter="mobile">
+
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="6" y="2" width="12" height="20" rx="2"/>
+                            <path d="M11 18h2"/>
+                        </svg>
+                    </span>
+
+                    <strong>Mobile Apps</strong>
+                    <span>Android and mobile</span>
+
+                </button>
+
+
+                <button class="category-card"
+                        data-filter="business">
+
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M3 21h18M5 21V7l7-4 7 4v14"/>
+                            <path d="M9 21v-6h6v6M9 10h.01M15 10h.01"/>
+                        </svg>
+                    </span>
+
+                    <strong>Business Systems</strong>
+                    <span>Management solutions</span>
+
+                </button>
+
+
+                <button class="category-card"
+                        data-filter="experimental">
+
+                    <span class="category-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M9 3h6m-5 0v7l-5 9a1 1 0 0 0 1 2h12a1 1 0 0 0 1-2l-5-9V3"/>
+                            <path d="M8 16h8"/>
+                        </svg>
+                    </span>
+
+                    <strong>Experimental</strong>
+                    <span>Research and innovation</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PROJECT GALLERY
+        ========================== -->
+
+        <section id="project-gallery" class="projects-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">THE PORTFOLIO</span>
+
+                <h2>Featured Projects</h2>
+
+                <p>
+                    Explore the concepts, systems and
+                    applications being developed.
+                </p>
+
+            </div>
+
+
+            <div class="project-grid" id="project-grid">
+
+
+                <!-- PROJECT 1 -->
+
+                <article class="project-card"
+                         data-category="web">
+
+                    <div class="project-image website-preview">
+
+                        <span class="preview-label">WEB PLATFORM</span>
+
+                        <div class="mini-browser">
+                            <div class="mini-browser-top">
+                                <span></span><span></span><span></span>
+                            </div>
+
+                            <div class="mini-browser-content">
+                                <strong>PIKEEII-TECH</strong>
+                                <div class="mini-lines"></div>
+                                <div class="mini-lines short"></div>
+                                <div class="mini-blocks">
+                                    <i></i><i></i><i></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <span class="project-number">01</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">WEB DEVELOPMENT</span>
+
+                        <h3>PIKEEII-TECH Website</h3>
+
+                        <p>
+                            A personal technology platform
+                            showcasing development projects,
+                            digital tools, AI experiments
+                            and technical knowledge.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-features">
+                            <strong>Key Features</strong>
+                            <ul>
+                                <li>Responsive website pages</li>
+                                <li>Interactive user interface</li>
+                                <li>Project and learning sections</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-footer">
+                            <span class="project-status progress">
+                                In Development
+                            </span>
+                            <span class="project-links">
+                                <span>Demo coming soon</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 2 -->
+
+                <article class="project-card"
+                         data-category="business">
+
+                    <div class="project-image bms-preview">
+
+                        <span class="preview-label">BUSINESS SOFTWARE</span>
+
+                        <div class="dashboard-preview">
+
+                            <div class="dashboard-sidebar"></div>
+
+                            <div class="dashboard-main">
+                                <div class="dashboard-heading"></div>
+
+                                <div class="dashboard-boxes">
+                                    <i></i><i></i><i></i>
+                                </div>
+
+                                <div class="dashboard-chart"></div>
+                            </div>
+
+                        </div>
+
+                        <span class="project-number">02</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">BUSINESS MANAGEMENT</span>
+
+                        <h3>BMS v2.0</h3>
+
+                        <p>
+                            A comprehensive Business Management
+                            System designed to manage sales,
+                            inventory, finance, CRM and
+                            business operations.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>MySQL</span>
+                            <span>Flutter</span>
+                        </div>
+
+                        <div class="project-features">
+                            <strong>Key Features</strong>
+                            <ul>
+                                <li>Sales and POS management</li>
+                                <li>Inventory and stock control</li>
+                                <li>Finance and business analytics</li>
+                                <li>Multi-branch management</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-footer">
+                            <span class="project-status progress">
+                                In Development
+                            </span>
+                            <span class="project-links">
+                                <span>Demo coming soon</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 3 -->
+
+                <article class="project-card"
+                         data-category="business">
+
+                    <div class="project-image school-preview">
+
+                        <span class="preview-label">EDUCATION SYSTEM</span>
+
+                        <div class="school-visual">
+                            <svg viewBox="0 0 100 100">
+                                <path d="M10 40 50 15l40 25v45H10z"/>
+                                <path d="M35 85V55h30v30M25 45h10m30 0h10"/>
+                            </svg>
+                            <strong>STUDENT PORTAL</strong>
+                            <span>Learning & Administration</span>
+                        </div>
+
+                        <span class="project-number">03</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">SCHOOL SOLUTIONS</span>
+
+                        <h3>School Management Solutions</h3>
+
+                        <p>
+                            Digital management solutions
+                            intended to improve student
+                            administration, academic records
+                            and school operations.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+
+                        <div class="project-features">
+                            <strong>Planned Features</strong>
+                            <ul>
+                                <li>Student registration</li>
+                                <li>Academic records</li>
+                                <li>Fee management</li>
+                                <li>Administrative dashboards</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-footer">
+                            <span class="project-status concept">
+                                Concept
+                            </span>
+                            <span class="project-links">
+                                <span>Demo unavailable</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 4 -->
+
+                <article class="project-card"
+                         data-category="business">
+
+                    <div class="project-image pos-preview">
+
+                        <span class="preview-label">POINT OF SALE</span>
+
+                        <div class="pos-screen">
+                            <div class="pos-top"></div>
+                            <div class="pos-products">
+                                <i></i><i></i><i></i><i></i>
+                            </div>
+                            <div class="pos-total"></div>
+                        </div>
+
+                        <span class="project-number">04</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">BUSINESS SYSTEMS</span>
+
+                        <h3>POS Management System</h3>
+
+                        <p>
+                            A retail and wholesale point-of-sale
+                            solution for managing transactions,
+                            products, receipts and business sales.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-features">
+                            <strong>Planned Features</strong>
+                            <ul>
+                                <li>Product and barcode management</li>
+                                <li>Sales and receipts</li>
+                                <li>Stock tracking</li>
+                                <li>Sales reports</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-footer">
+                            <span class="project-status concept">
+                                Concept
+                            </span>
+                            <span class="project-links">
+                                <span>Demo unavailable</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 5 -->
+
+                <article class="project-card"
+                         data-category="business">
+
+                    <div class="project-image farm-preview">
+
+                        <span class="preview-label">FARM TECHNOLOGY</span>
+
+                        <div class="farm-visual">
+                            <svg viewBox="0 0 100 100">
+                                <path d="M50 85V45m0 20C15 65 20 35 20 35c25 0 30 20 30 30m0-10c0-25 30-35 30-35 5 30-10 45-30 45"/>
+                            </svg>
+                            <strong>FARM MANAGER</strong>
+                            <span>Production • Stock • Finance</span>
+                        </div>
+
+                        <span class="project-number">05</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">AGRICULTURAL TECHNOLOGY</span>
+
+                        <h3>Farm Management System</h3>
+
+                        <p>
+                            A digital solution for managing
+                            farm activities, production,
+                            inventory, expenses and income.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-features">
+                            <strong>Planned Features</strong>
+                            <ul>
+                                <li>Farm production records</li>
+                                <li>Egg and livestock tracking</li>
+                                <li>Expense management</li>
+                                <li>Profit and loss reports</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-footer">
+                            <span class="project-status concept">
+                                Concept
+                            </span>
+                            <span class="project-links">
+                                <span>Demo unavailable</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 6 -->
+
+                <article class="project-card"
+                         data-category="experimental">
+
+                    <div class="project-image ai-preview">
+
+                        <span class="preview-label">AI EXPERIMENT</span>
+
+                        <div class="ai-orb">
+                            <span></span>
+                        </div>
+
+                        <strong>NEXUS AI</strong>
+
+                        <span class="project-number">06</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">ARTIFICIAL INTELLIGENCE</span>
+
+                        <h3>NEXUS AI</h3>
+
+                        <p>
+                            An experimental personal AI
+                            assistant concept combining
+                            software, hardware and intelligent
+                            interactions.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>AI APIs</span>
+                        </div>
+
+                        <div class="project-features">
+                            <strong>Exploration Areas</strong>
+                            <ul>
+                                <li>Conversational AI</li>
+                                <li>Voice interactions</li>
+                                <li>Camera-assisted experiences</li>
+                                <li>Smart device integration</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-footer">
+                            <span class="project-status experimental">
+                                Experimental
+                            </span>
+                            <span class="project-links">
+                                <span>Prototype exploration</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 7 -->
+
+                <article class="project-card"
+                         data-category="mobile">
+
+                    <div class="project-image mobile-preview">
+
+                        <span class="preview-label">MOBILE APPLICATION</span>
+
+                        <div class="phone-mockup">
+                            <div class="phone-notch"></div>
+                            <div class="phone-content">
+                                <i></i><i></i><i></i>
+                                <span></span>
+                            </div>
+                        </div>
+
+                        <span class="project-number">07</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">MOBILE DEVELOPMENT</span>
+
+                        <h3>Mobile Application Projects</h3>
+
+                        <p>
+                            Mobile application development
+                            experiments focused on bringing
+                            digital services and software
+                            solutions to smartphones.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>REST API</span>
+                        </div>
+
+                        <div class="project-features">
+                            <strong>Development Areas</strong>
+                            <ul>
+                                <li>Android applications</li>
+                                <li>Mobile dashboards</li>
+                                <li>API integration</li>
+                                <li>User-friendly interfaces</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-footer">
+                            <span class="project-status concept">
+                                Exploration
+                            </span>
+                            <span class="project-links">
+                                <span>Demo unavailable</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 8 -->
+
+                <article class="project-card"
+                         data-category="desktop">
+
+                    <div class="project-image desktop-preview">
+
+                        <span class="preview-label">DESKTOP APPLICATION</span>
+
+                        <div class="desktop-visual">
+                            <svg viewBox="0 0 24 24">
+                                <rect x="2" y="3" width="20" height="15" rx="2"/>
+                                <path d="M8 21h8m-4-3v3"/>
+                            </svg>
+                            <strong>DESKTOP LAB</strong>
+                            <span>Utilities & Productivity</span>
+                        </div>
+
+                        <span class="project-number">08</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">DESKTOP DEVELOPMENT</span>
+
+                        <h3>Desktop Applications</h3>
+
+                        <p>
+                            An area for developing desktop
+                            utilities, productivity applications
+                            and standalone software systems.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>Electron</span>
+                        </div>
+
+                        <div class="project-features">
+                            <strong>Development Areas</strong>
+                            <ul>
+                                <li>Standalone applications</li>
+                                <li>Data management utilities</li>
+                                <li>Desktop user interfaces</li>
+                                <li>Local database integration</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-footer">
+                            <span class="project-status concept">
+                                Exploration
+                            </span>
+                            <span class="project-links">
+                                <span>Demo unavailable</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+            <p class="empty-message" id="empty-message" hidden>
+                No projects found in this category.
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             COLLABORATION
+        ========================== -->
+
+        <section class="collaboration-section">
+
+            <div class="collaboration-content">
+
+                <span class="eyebrow">HAVE AN IDEA?</span>
+
+                <h2>
+                    Let's build something
+                    <span>innovative.</span>
+                </h2>
+
+                <p>
+                    Have a project idea, software challenge
+                    or collaboration opportunity?
+
+                    Let's connect, explore possibilities
+                    and turn ideas into practical solutions.
+                </p>
+
+                <a href="contact.html" class="btn-primary">
+                    Get in Touch
+                </a>
+
+            </div>
+
+            <div class="collaboration-icon">
+
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 2v20M2 12h20"/>
+                    <path d="m5 5 14 14M19 5 5 19"/>
+                </svg>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <h2>PIKEEII-TECH<span>.</span></h2>
+
+                <p class="tagline">
+                    Technology. Business. Innovation.
+                    Digital Solutions.
+                </p>
+
+                <p>
+                    Exploring technology, building innovative
+                    software and transforming ideas into
+                    practical digital solutions.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="tools.html">Tools</a>
+                <a href="ai-lab.html">AI Lab</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Resources</h3>
+
+                <a href="student-hub.html">Student Hub</a>
+                <a href="blog.html">Blog</a>
+                <a href="#">Tutorials</a>
+                <a href="#">Documentation</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Connect</h3>
+
+                <a href="contact.html">Contact Us</a>
+                <a href="#">Collaborations</a>
+                <a href="#">Project Inquiries</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="social-links">
+
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+
+            </div>
+
+            <p>
+                &copy; 2026 PIKEEII-TECH.
+                All rights reserved.
+            </p>
+
+            <p>
+                Designed with purpose. Built through hands.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+
+</body>
+</html>

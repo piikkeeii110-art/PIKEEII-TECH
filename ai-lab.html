@@ -1,0 +1,547 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore artificial intelligence experiments, prototypes and intelligent digital solutions at PIKEEII-TECH.">
+    <title>AI Lab | PIKEEII-TECH</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ai-lab.css">
+
+    <script src="js/ai-lab.js" defer></script>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="ai-nav">
+    <a href="index.html" class="ai-brand">
+        <span class="brand-mark">&lt;/&gt;</span>
+        PIKEEII<span>-TECH</span>
+    </a>
+
+    <button class="ai-nav-toggle" id="aiNavToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+
+    <div class="ai-nav-links" id="aiNavLinks">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="tools.html">Tools</a>
+        <a href="ai-lab.html" class="active">AI Lab</a>
+        <a href="student-hub.html">Student Hub</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<main>
+
+    <!-- HERO -->
+    <section class="ai-hero">
+        <div class="ai-background-grid"></div>
+        <div class="ai-glow ai-glow-one"></div>
+        <div class="ai-glow ai-glow-two"></div>
+
+        <div class="ai-hero-content reveal">
+            <span class="ai-eyebrow">
+                <span class="status-dot"></span>
+                ARTIFICIAL INTELLIGENCE / EXPERIMENTAL LAB
+            </span>
+
+            <h1>
+                Exploring the
+                <span>Intelligence</span>
+                of Tomorrow.
+            </h1>
+
+            <p>
+                A space for experimenting with artificial intelligence,
+                developing intelligent applications and exploring how
+                technology can solve real-world problems.
+            </p>
+
+            <div class="ai-hero-actions">
+                <a href="#experiments" class="ai-button ai-primary">
+                    Explore AI Projects
+                    <span>↗</span>
+                </a>
+
+                <a href="#playground" class="ai-button ai-secondary">
+                    Enter Playground
+                </a>
+            </div>
+
+            <div class="ai-hero-info">
+                <div>
+                    <strong>AI</strong>
+                    <small>Research & Experiments</small>
+                </div>
+                <div>
+                    <strong>ML</strong>
+                    <small>Learning & Exploration</small>
+                </div>
+                <div>
+                    <strong>∞</strong>
+                    <small>Possibilities</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI VISUAL -->
+        <div class="ai-hero-visual reveal">
+            <div class="neural-orbit orbit-outer"></div>
+            <div class="neural-orbit orbit-middle"></div>
+            <div class="neural-orbit orbit-inner"></div>
+
+            <svg class="neural-svg" viewBox="0 0 400 400"
+                 role="img" aria-label="Abstract connected artificial intelligence network">
+                <defs>
+                    <linearGradient id="neuralGradient" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#a78bfa"/>
+                        <stop offset="100%" stop-color="#38bdf8"/>
+                    </linearGradient>
+                </defs>
+
+                <g class="neural-lines" stroke="url(#neuralGradient)"
+                   stroke-width="1.5" fill="none">
+                    <path d="M200 200 L95 105 L200 45 L305 105 L200 200"/>
+                    <path d="M200 200 L305 295 L200 355 L95 295 L200 200"/>
+                    <path d="M95 105 L95 295"/>
+                    <path d="M305 105 L305 295"/>
+                    <path d="M95 105 L305 295"/>
+                    <path d="M305 105 L95 295"/>
+                    <path d="M200 45 L200 355"/>
+                    <path d="M95 105 L305 105"/>
+                    <path d="M95 295 L305 295"/>
+                </g>
+
+                <g fill="#a78bfa" class="neural-nodes">
+                    <circle cx="200" cy="200" r="10"/>
+                    <circle cx="95" cy="105" r="6"/>
+                    <circle cx="305" cy="105" r="6"/>
+                    <circle cx="95" cy="295" r="6"/>
+                    <circle cx="305" cy="295" r="6"/>
+                    <circle cx="200" cy="45" r="6"/>
+                    <circle cx="200" cy="355" r="6"/>
+                </g>
+
+                <circle cx="200" cy="200" r="28"
+                        fill="none" stroke="#38bdf8" opacity=".6"/>
+            </svg>
+
+            <div class="ai-core">
+                <span>AI</span>
+                <small>CORE</small>
+            </div>
+
+            <div class="floating-ai-label label-top">NEURAL NETWORK</div>
+            <div class="floating-ai-label label-left">MACHINE LEARNING</div>
+            <div class="floating-ai-label label-right">AUTOMATION</div>
+            <div class="floating-ai-label label-bottom">INTELLIGENCE</div>
+        </div>
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="ai-intro section-space reveal">
+        <div class="ai-section-title">
+            <span class="ai-section-label">ABOUT THE LAB</span>
+            <h2>Where curiosity meets <span>technology.</span></h2>
+        </div>
+
+        <p>
+            The AI Lab explores the practical use of artificial intelligence
+            in software development, business operations, education and
+            everyday digital experiences.
+
+            From intelligent chatbots to computer vision and automation,
+            this is where concepts are tested, prototypes are developed
+            and new ideas take shape.
+        </p>
+    </section>
+
+
+    <!-- AI DOMAINS -->
+    <section class="ai-domains section-space" id="ai-domains">
+        <div class="ai-section-title reveal">
+            <span class="ai-section-label">AREAS OF EXPLORATION</span>
+            <h2>Discover the <span>AI Universe</span></h2>
+            <p>Different fields. New possibilities. Real-world applications.</p>
+        </div>
+
+        <div class="ai-domain-grid">
+
+            <article class="ai-domain-card reveal">
+                <div class="domain-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3v3M12 18v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/>
+                        <circle cx="12" cy="12" r="5"/>
+                    </svg>
+                </div>
+                <h3>AI Experiments</h3>
+                <p>Test ideas, explore AI models and understand intelligent systems through practical experiments.</p>
+                <span class="domain-number">01 / EXPERIMENTS</span>
+            </article>
+
+            <article class="ai-domain-card reveal">
+                <div class="domain-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="3" y="4" width="18" height="14" rx="2"/>
+                        <path d="M8 22h8m-4-4v4M8 9l2 2-2 2m5 0h3"/>
+                    </svg>
+                </div>
+                <h3>AI Applications</h3>
+                <p>Build applications that use intelligent models to assist users and improve digital experiences.</p>
+                <span class="domain-number">02 / APPLICATIONS</span>
+            </article>
+
+            <article class="ai-domain-card reveal">
+                <div class="domain-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3a8 8 0 0 0-8 8v5a3 3 0 0 0 3 3h1v-6H7a2 2 0 0 0-2 2v-4a7 7 0 0 1 14 0v4a2 2 0 0 0-2-2h-1v6h1a3 3 0 0 0 3-3v-5a8 8 0 0 0-8-8Z"/>
+                        <path d="M9 21h6"/>
+                    </svg>
+                </div>
+                <h3>AI Chatbots</h3>
+                <p>Explore conversational assistants, customer support bots and intelligent digital companions.</p>
+                <span class="domain-number">03 / CONVERSATION</span>
+            </article>
+
+            <article class="ai-domain-card reveal">
+                <div class="domain-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 2v4m0 12v4M2 12h4m12 0h4"/>
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="m19 5 2-2M3 21l2-2"/>
+                    </svg>
+                </div>
+                <h3>AI Automation</h3>
+                <p>Investigate intelligent workflows, repetitive task automation and connected systems.</p>
+                <span class="domain-number">04 / AUTOMATION</span>
+            </article>
+
+            <article class="ai-domain-card reveal">
+                <div class="domain-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/>
+                        <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                </div>
+                <h3>Computer Vision</h3>
+                <p>Explore how machines interpret images, objects, environments and visual information.</p>
+                <span class="domain-number">05 / VISION</span>
+            </article>
+
+            <article class="ai-domain-card reveal">
+                <div class="domain-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="3" y="3" width="18" height="18" rx="3"/>
+                        <circle cx="8" cy="8" r="1"/>
+                        <path d="m4 17 5-5 3 3 3-4 5 6"/>
+                    </svg>
+                </div>
+                <h3>AI Image Generation</h3>
+                <p>Experiment with text-to-image systems, creative AI and visual content generation.</p>
+                <span class="domain-number">06 / GENERATIVE AI</span>
+            </article>
+
+            <article class="ai-domain-card reveal">
+                <div class="domain-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/>
+                        <path d="M8 7h8m-8 4h8"/>
+                    </svg>
+                </div>
+                <h3>AI Learning Resources</h3>
+                <p>Learn about machine learning, neural networks, AI development and model integration.</p>
+                <span class="domain-number">07 / LEARNING</span>
+            </article>
+
+            <article class="ai-domain-card reveal">
+                <div class="domain-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3 14.5 9.5 21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/>
+                        <path d="m19 2 .8 2.2L22 5l-2.2.8L19 8l-.8-2.2L16 5l2.2-.8L19 2Z"/>
+                    </svg>
+                </div>
+                <h3>Experimental Prototypes</h3>
+                <p>Turn concepts into early-stage prototypes and test new technology combinations.</p>
+                <span class="domain-number">08 / PROTOTYPES</span>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- EXPERIMENTS / PROJECTS -->
+    <section class="ai-experiments section-space" id="experiments">
+        <div class="ai-section-title reveal">
+            <span class="ai-section-label">THE EXPERIMENTAL WORKSPACE</span>
+            <h2>Projects & <span>Prototypes</span></h2>
+            <p>Ideas being explored, designed and developed.</p>
+        </div>
+
+        <div class="experiment-grid">
+
+            <article class="experiment-card featured-experiment reveal">
+                <div class="experiment-visual nexus-visual">
+                    <div class="nexus-rings">
+                        <div class="nexus-ring ring-a"></div>
+                        <div class="nexus-ring ring-b"></div>
+                        <div class="nexus-ring ring-c"></div>
+                        <div class="nexus-core">N</div>
+                    </div>
+                    <span class="visual-caption">PERSONAL AI SYSTEM</span>
+                </div>
+
+                <div class="experiment-info">
+                    <div class="experiment-meta">
+                        <span>PERSONAL AI</span>
+                        <span class="project-status">CONCEPT / EXPLORATION</span>
+                    </div>
+                    <h3>NEXUS AI</h3>
+                    <p>
+                        An experimental personal AI assistant concept exploring
+                        conversational interaction, intelligent assistance,
+                        software and connected hardware.
+                    </p>
+                    <div class="experiment-tags">
+                        <span>AI</span><span>Node.js</span><span>Voice</span><span>Hardware</span>
+                    </div>
+                    <a href="#ai-domains">Explore concept <span>↗</span></a>
+                </div>
+            </article>
+
+            <article class="experiment-card reveal">
+                <div class="experiment-visual chatbot-visual">
+                    <div class="chat-demo">
+                        <div class="chat-dot"></div>
+                        <div class="chat-line long"></div>
+                        <div class="chat-line short"></div>
+                        <div class="chat-response">Hello! How can I help?</div>
+                    </div>
+                    <span class="visual-caption">CONVERSATIONAL AI</span>
+                </div>
+
+                <div class="experiment-info">
+                    <div class="experiment-meta">
+                        <span>CHATBOT SYSTEMS</span>
+                        <span class="project-status concept">EXPLORATION</span>
+                    </div>
+                    <h3>Intelligent Chatbots</h3>
+                    <p>Exploring assistants for answering questions, supporting users and automating conversations.</p>
+                    <div class="experiment-tags">
+                        <span>JavaScript</span><span>APIs</span><span>Backend</span>
+                    </div>
+                    <a href="#playground">Try demo playground <span>↗</span></a>
+                </div>
+            </article>
+
+            <article class="experiment-card reveal">
+                <div class="experiment-visual vision-visual">
+                    <div class="vision-frame">
+                        <span class="vision-corner top-left"></span>
+                        <span class="vision-corner top-right"></span>
+                        <span class="vision-corner bottom-left"></span>
+                        <span class="vision-corner bottom-right"></span>
+                        <div class="vision-object"></div>
+                        <span class="vision-detection">OBJECT DETECTION</span>
+                    </div>
+                    <span class="visual-caption">COMPUTER VISION</span>
+                </div>
+
+                <div class="experiment-info">
+                    <div class="experiment-meta">
+                        <span>VISUAL INTELLIGENCE</span>
+                        <span class="project-status concept">RESEARCH</span>
+                    </div>
+                    <h3>Computer Vision Lab</h3>
+                    <p>Exploring image recognition, object detection and visual understanding systems.</p>
+                    <div class="experiment-tags">
+                        <span>Python</span><span>OpenCV</span><span>AI Models</span>
+                    </div>
+                    <a href="#learning-resources">Explore learning <span>↗</span></a>
+                </div>
+            </article>
+
+            <article class="experiment-card reveal">
+                <div class="experiment-visual automation-visual">
+                    <div class="automation-flow">
+                        <div>INPUT</div>
+                        <span>→</span>
+                        <div class="automation-node">AI</div>
+                        <span>→</span>
+                        <div>OUTPUT</div>
+                    </div>
+                    <span class="visual-caption">INTELLIGENT WORKFLOWS</span>
+                </div>
+
+                <div class="experiment-info">
+                    <div class="experiment-meta">
+                        <span>WORKFLOW SYSTEMS</span>
+                        <span class="project-status concept">EXPLORATION</span>
+                    </div>
+                    <h3>AI Automation</h3>
+                    <p>Investigating how AI can connect applications, process information and automate workflows.</p>
+                    <div class="experiment-tags">
+                        <span>Node.js</span><span>APIs</span><span>Automation</span>
+                    </div>
+                    <a href="#learning-resources">Explore resources <span>↗</span></a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- PLAYGROUND -->
+    <section class="ai-playground section-space" id="playground">
+        <div class="ai-section-title reveal">
+            <span class="ai-section-label">INTERACTIVE EXPERIMENT</span>
+            <h2>AI <span>Playground</span></h2>
+            <p>Try a simple local chatbot demonstration.</p>
+        </div>
+
+        <div class="playground-window reveal">
+            <div class="playground-header">
+                <div class="playground-title">
+                    <span class="playground-live"></span>
+                    PIKEEII AI / DEMO ASSISTANT
+                </div>
+                <span class="demo-label">FRONT-END DEMO</span>
+            </div>
+
+            <div class="chat-messages" id="chatMessages" aria-live="polite">
+                <div class="message assistant-message">
+                    <div class="message-avatar">AI</div>
+                    <div class="message-bubble">
+                        Hello! Welcome to the PIKEEII-TECH AI Lab.
+                        I'm a simple demonstration chatbot. Ask me about
+                        AI, programming or this website!
+                    </div>
+                </div>
+            </div>
+
+            <div class="suggested-prompts">
+                <button class="prompt-chip" data-prompt="What is artificial intelligence?">What is AI?</button>
+                <button class="prompt-chip" data-prompt="Explain machine learning.">Machine learning</button>
+                <button class="prompt-chip" data-prompt="What is computer vision?">Computer vision</button>
+            </div>
+
+            <form class="chat-input-area" id="chatForm">
+                <input type="text" id="chatInput"
+                       placeholder="Ask something about technology..."
+                       autocomplete="off" required>
+                <button type="submit" aria-label="Send message">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="m22 2-7 20-4-9-9-4Z"/>
+                        <path d="M22 2 11 13"/>
+                    </svg>
+                </button>
+            </form>
+
+            <p class="playground-note">
+                Demonstration only. Responses are generated locally and are not powered by a live AI model.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- LEARNING RESOURCES -->
+    <section class="ai-resources section-space" id="learning-resources">
+        <div class="ai-section-title reveal">
+            <span class="ai-section-label">BUILD YOUR KNOWLEDGE</span>
+            <h2>AI Learning <span>Resources</span></h2>
+            <p>Explore trusted starting points for understanding and building AI systems.</p>
+        </div>
+
+        <div class="resource-grid">
+
+            <a class="resource-card reveal"
+               href="https://www.tensorflow.org/learn"
+               target="_blank" rel="noopener">
+                <span class="resource-icon">TF</span>
+                <div><h3>TensorFlow</h3><p>Machine learning tutorials and guides.</p></div>
+                <span class="resource-arrow">↗</span>
+            </a>
+
+            <a class="resource-card reveal"
+               href="https://pytorch.org/tutorials/"
+               target="_blank" rel="noopener">
+                <span class="resource-icon">PT</span>
+                <div><h3>PyTorch</h3><p>Deep learning tutorials and examples.</p></div>
+                <span class="resource-arrow">↗</span>
+            </a>
+
+            <a class="resource-card reveal"
+               href="https://huggingface.co/learn"
+               target="_blank" rel="noopener">
+                <span class="resource-icon">HF</span>
+                <div><h3>Hugging Face</h3><p>Explore models, datasets and AI courses.</p></div>
+                <span class="resource-arrow">↗</span>
+            </a>
+
+            <a class="resource-card reveal"
+               href="https://developers.google.com/machine-learning"
+               target="_blank" rel="noopener">
+                <span class="resource-icon">ML</span>
+                <div><h3>Google ML</h3><p>Machine learning guides and foundations.</p></div>
+                <span class="resource-arrow">↗</span>
+            </a>
+
+            <a class="resource-card reveal"
+               href="https://opencv.org/"
+               target="_blank" rel="noopener">
+                <span class="resource-icon">CV</span>
+                <div><h3>OpenCV</h3><p>Computer vision tools and documentation.</p></div>
+                <span class="resource-arrow">↗</span>
+            </a>
+
+            <a class="resource-card reveal"
+               href="https://www.kaggle.com/learn"
+               target="_blank" rel="noopener">
+                <span class="resource-icon">KG</span>
+                <div><h3>Kaggle Learn</h3><p>Hands-on data science and AI learning.</p></div>
+                <span class="resource-arrow">↗</span>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="ai-final-cta">
+        <div class="cta-glow"></div>
+        <div class="reveal">
+            <span class="ai-section-label">THE FUTURE IS BUILT THROUGH EXPERIMENTATION</span>
+            <h2>Imagine it. Explore it. <span>Build it.</span></h2>
+            <p>Every intelligent solution begins with a question and an experiment.</p>
+            <a href="projects.html" class="ai-button ai-primary">Explore My Projects ↗</a>
+        </div>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="ai-footer">
+    <div class="ai-footer-main">
+        <a href="index.html" class="ai-brand">
+            <span class="brand-mark">&lt;/&gt;</span>
+            PIKEEII<span>-TECH</span>
+        </a>
+        <p>Technology, Business, Innovation and Digital Solutions.</p>
+    </div>
+
+    <div class="ai-footer-bottom">
+        <p>© 2026 PIKEEII-TECH. All rights reserved.</p>
+        <p>Designed with purpose. Built through hands.</p>
+    </div>
+</footer>
+
+</body>
+</html>

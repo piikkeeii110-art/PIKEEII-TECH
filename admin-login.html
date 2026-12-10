@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d1b">
+    <title>Admin Login | PIKEEII-TECH</title>
+    <link rel="stylesheet" href="css/admin-login.css">
+    <script src="js/admin-login.js" defer></script>
+</head>
+<body>
+
+    <main class="login-wrapper">
+        <a href="index.html" class="brand">PIKEEII-TECH<span>.</span></a>
+
+        <section class="login-card">
+            <div class="login-icon">⌘</div>
+
+            <span class="eyebrow">ADMINISTRATION PORTAL</span>
+            <h1>Welcome back.</h1>
+            <p>Sign in to manage your inquiries and communications.</p>
+
+            <form id="loginForm">
+                <label for="email">Administrator email</label>
+                <input type="email" id="email" name="email"
+                    placeholder="admin@example.com" autocomplete="username" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password" required>
+
+                <button type="submit" id="loginButton">
+                    <span>Sign In</span>
+                    <span>→</span>
+                </button>
+
+                <p id="loginStatus" class="login-status" aria-live="polite"></p>
+            </form>
+
+            <a href="index.html" class="back-link">← Back to website</a>
+        </section>
+
+        <p class="login-footer">PIKEEII-TECH · Secure Administrator Access</p>
+    </main>
+
+</body>
+</html>
